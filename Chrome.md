@@ -50,6 +50,9 @@
 
 自從改使用 Apple 內建的 Calendar 串接 Google Calendar 後就很少開網頁版，這部分就不是必要了。
 
+### 拿掉 Chrome　視窗右上角的帳號切換按鈕
+
+<https://blog.gslin.org/archives/2015/01/20/5544/%E6%8A%8A-google-chrome-%E5%8F%B3%E4%B8%8A%E8%A7%92%E7%9A%84%E5%B8%B3%E8%99%9F%E7%AE%A1%E7%90%86%E5%8A%9F%E8%83%BD%E6%8B%BF%E6%8E%89-profile-management/>
 ### YouTube, NicoNico 影片下載外掛
 
 * Youtube Downloader 似乎已經全面從 Chrome app store 消失，優質替代方案 = Firefox + `Youtube Video and Audio Downloader` Add-on
