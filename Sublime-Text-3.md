@@ -145,6 +145,8 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 
 # Preferences > Key Bindings - User 
 
+其中 toogle_side_bar + toggle_minimap 的指令需要 "Chain of Command" Package
+
 ``` json
 [
   {"keys": ["super+shift+r"], "command": "reveal_in_side_bar"},
