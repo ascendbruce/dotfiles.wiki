@@ -161,6 +161,10 @@ Features > Calculator > Ignore thousands separator
 
     purge
 
+## 直接刪除檔案
+
+https://github.com/alexandroid/delete-immediately
+
 ## 解除 iTunes play button 綁架
 
 http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
