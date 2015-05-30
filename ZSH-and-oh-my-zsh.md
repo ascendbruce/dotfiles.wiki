@@ -30,6 +30,13 @@ gentoo 最類似傳統的 linux prompt，且速度快。
 * sublime: 增加 `st` 跟 `stt` 兩個指令。`st` 幾乎可取代官方的 `subl` 指令
 * 其他的有些是增加自動完成功能，有些其實我也沒有用到
 
+## Vim
+
+透過這兩個專案來安裝
+
+https://github.com/tpope/vim-bundler
+https://github.com/tpope/vim-rails
+
 ## 其他雜項設定
 
     # aliases
