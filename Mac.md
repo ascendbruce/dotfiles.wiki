@@ -87,11 +87,6 @@
 * 打開 Calendar.app > Preferences > General > Start week on 改成 Monday，這樣 widgets 也會跟著改
 * 中央氣象局溫度趨勢預報圖，用 Safari 打開後 Open in Dashboard
 
-## DNS
-
-1. `168.95.192.1`
-2. `8.8.8.8`
-
 ## 其他設定
 
 Mac OSX 10.9 以上若遇到 `can't be opened because it is from an unidentified developer`
@@ -170,6 +165,7 @@ https://github.com/alexandroid/delete-immediately
 http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
 
 ### OnyX
+
 * Parameters
   * General
     * 勾選 Remove the alert message on first opening applications downloaded from the internet
@@ -212,7 +208,7 @@ Preferences > Advanced >
 
 ### Go2Shell
 
-請把 App Store 版移除，並下載官網版 <http://zipzapmac.com/go2shell>
+請使用官網版 <http://zipzapmac.com/go2shell>，如果已經裝 App Store 版，請先移除。
 
 官網版給的是安裝程式，執行後就會幫你放到 Finder 視窗工具列上。
 
@@ -222,13 +218,6 @@ Preferences > Advanced >
 > 
 > * 選 iTerm2
 > * 指令改為 `cd %PATH%`
-
-### 放到 Finder Toolbar
-
-用拖曳的，Mavericks 之後好像必須加上 option+command 才能拖進去
-
-* Go2Shell
-* Disk Utility
 
 ### Skype
 
@@ -276,6 +265,12 @@ Preferences > Keys
   * Ehon
     * ↑ : Next Page
     * ↓ : Previous Page
+* Internet Accounts
+  * 登入 iCloud
+  * 登入 Google 但只留下想 Sync 的服務
+* Network
+  1. `168.95.192.1`
+  2. `8.8.8.8`
 * Dictation & Speech
   * System Voice : Tom (需要下載 Customize > US English Male > Tom)
   * Speak selected text when the key is pressed : Option+Esc
