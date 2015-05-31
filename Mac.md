@@ -193,9 +193,21 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 
 Path bar, Status bar 通通叫出來
 
+Preferences > General > Spring-loaded folders and windows >
 
-Perfernces > General > Spring-loaded folders and windows > 調到 Short
-Perfernces > Sidebar > 隱藏 All my files
+* 調到 Short
+* New finder windows show > 選擇 home dir
+
+Preferences > Sidebar
+
+* 隱藏 All my files
+* 勾選 home dir
+
+Preferences > Advanced >
+
+* Check “Show all filename extensions”
+* Uncheck “Show warning before changing an extension“
+* When performing a search > 選擇 “the current folder”
 
 
 ### Go2Shell
