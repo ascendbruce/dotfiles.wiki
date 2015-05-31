@@ -243,6 +243,7 @@ Preferences > Keys
 * Mission Control > 
   * Automatically rearrange spaces based on most recent use > 取消
   * Displays have separate Spaces > 取消
+  * When switching to an application, switch to a Space with open windows for the application > 取消 (如此一來，switch 到 Finder 就不會亂跳 Space，按個 Cmd+N 就可在當前 Space 開新 finder 視窗)
 * Trackpad 手勢全開
 * Language
   1. English
