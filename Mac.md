@@ -268,6 +268,8 @@ Preferences > Keys
 * Internet Accounts
   * 登入 iCloud
   * 登入 Google 但只留下想 Sync 的服務
+    * Google Calendar：當次要 Calendar，因為有些共用日曆還是透過 Google
+    * Google Contact：設為主要 Contact，原因是使用 Gmail 往來 Emails 時就會自動更新 Google Contact，因此應該以這邊為主。手機上也要做此設定。
 * Network
   1. `168.95.192.1`
   2. `8.8.8.8`
