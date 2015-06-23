@@ -205,7 +205,7 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 	"scroll_past_end": true,
 	"show_full_path": true,
 	"tab_size": 2,
-	"theme": "Seti.sublime-theme",
+	"theme": "Seti_orig.sublime-theme",
 	"translate_tabs_to_spaces": true,
 	"trim_trailing_white_space_on_save": true,
 	"wide_caret": true
