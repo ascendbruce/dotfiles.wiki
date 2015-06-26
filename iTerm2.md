@@ -44,6 +44,7 @@
 
 * 刪除 `option` + `←` (因為會跟下一節要新增的快速鍵衝突所以要砍掉)
 * 刪除 `option` + `→`
+* Load preset... > xterm with Numberic Keypad (支援 100% 鍵盤的右邊數字鍵)
 
 ## Keys
 
