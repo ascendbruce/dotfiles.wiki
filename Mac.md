@@ -144,6 +144,13 @@ Features > Calculator > Ignore thousands separator
 
 > Mac OSX 10.10 這招似乎不管用
 
+### 改變 screenshot 圖片儲存位置
+
+https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
+
+    defaults write com.apple.screencapture location ~/Pictures/Screenshots
+    killall SystemUIServer
+
 ### 釋放記憶體 Service
 
 1. 參考 [快樂小藥師-如何釋放mac的記憶體](http://mulicia.pixnet.net/blog/post/28075876-%E5%A6%82%E4%BD%95%E9%87%8B%E6%94%BEmac%E7%9A%84%E8%A8%98%E6%86%B6%E9%AB%94)
