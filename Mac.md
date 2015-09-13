@@ -148,6 +148,7 @@ Features > Calculator > Ignore thousands separator
 
 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
 
+    mkdir -p ~/Pictures/Screenshots
     defaults write com.apple.screencapture location ~/Pictures/Screenshots
     killall SystemUIServer
 
