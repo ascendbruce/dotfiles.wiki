@@ -1,37 +1,12 @@
-# Install oh-my-zsh
+# Zsh and oh-my-zsh
+
+## Install oh-my-zsh
 
 參考 [oh-my-zsh 的 The automatic installer](https://github.com/robbyrussell/oh-my-zsh#the-automatic-installer-do-you-trust-me) 小節安裝，目前的指令如下：
 
     curl -L http://install.ohmyz.sh | sh
 
 他應該也會順便幫你把 default shell 改成 zsh
-
-# Command line tools
-
-## subl
-
-    ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
-
-## github
-
-先裝 app 再從選單裝 command line tool
-
-## stree
-
-先裝 app 再從選單裝 command line tool
-
-## ksdiff
-
-先裝 app 再從選單裝 command line tool
-# Settings
-
-## Theme
-
-gentoo 最類似傳統的 linux prompt，且速度快。
-
-    ZSH_THEME="gentoo"
-
-> 有人喜歡 agnoster (常見特徵是藍色底的路徑箭頭、漂亮的 git 提示 icon)，但開啟比較慢所以我不喜歡。
 
 ## Plugins
 
@@ -48,6 +23,32 @@ Follow https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.
 ### git-prune
 
 Follow https://github.com/Seinh/git-prune
+
+## 套用 .zshrc
+
+套用 https://github.com/ascendbruce/dotfiles/blob/master/.zshrc
+
+> 我使用 gentoo theme，因為這個最類似傳統的 linux prompt，且速度快。
+>
+> 有人喜歡 agnoster (常見特徵是藍色底的路徑箭頭、漂亮的 git 提示 icon)，但開啟比較慢所以我不喜歡。
+
+## Command line tools
+
+### subl
+
+    ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
+
+### github
+
+先裝 app 再從選單裝 command line tool
+
+### stree
+
+先裝 app 再從選單裝 command line tool
+
+### ksdiff
+
+先裝 app 再從選單裝 command line tool
 
 ## Vim
 
