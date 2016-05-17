@@ -53,5 +53,5 @@ Follow https://github.com/Seinh/git-prune
 
 透過這兩個專案來安裝
 
-https://github.com/tpope/vim-bundler
-https://github.com/tpope/vim-rails
+* https://github.com/tpope/vim-bundler
+* https://github.com/tpope/vim-rails
