@@ -12,6 +12,17 @@
 
     ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
 
+## github
+
+先裝 app 再從選單裝 command line tool
+
+## stree
+
+先裝 app 再從選單裝 command line tool
+
+## ksdiff
+
+先裝 app 再從選單裝 command line tool
 # Settings
 
 ## Theme
@@ -24,11 +35,19 @@ gentoo 最類似傳統的 linux prompt，且速度快。
 
 ## Plugins
 
-    plugins=(brew git ruby rails rake rbenv bundler gem sublime git-hubflow history thor vagrant)
+### 內建 plugins
 
-* rbenv: 會自動幫你加上 `bundle exec`
-* sublime: 增加 `st` 跟 `stt` 兩個指令。`st` 幾乎可取代官方的 `subl` 指令
-* 其他的有些是增加自動完成功能，有些其實我也沒有用到
+* `bundler`: 會自動幫你加上 `bundle exec`
+* `sublime`: 增加 `st` 跟 `stt` 兩個指令。`st` 幾乎可取代官方的 `subl` 指令
+* 可以到官方 wiki 找 plugins 用法、也可以看其原始碼來了解用法 https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
+
+### zsh-syntax-highlighting
+
+Follow https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md#oh-my-zsh
+
+### git-prune
+
+Follow https://github.com/Seinh/git-prune
 
 ## Vim
 
@@ -36,32 +55,3 @@ gentoo 最類似傳統的 linux prompt，且速度快。
 
 https://github.com/tpope/vim-bundler
 https://github.com/tpope/vim-rails
-
-## 其他雜項設定
-
-    # aliases
-    alias lla="ls -al"
-    alias work="stt; stree .;"
-    alias finder="open -a Finder "
-
-    # fix broken Chinese chars
-    export LC_ALL=en_US.UTF-8
-    export LANG=en_US.UTF-8
-
-    # rbenv
-    eval "$(rbenv init -)"
-
-    # don't share history across terminal tabs
-    unsetopt inc_append_history
-    unsetopt share_history
-
-    # Preferred editor for local and remote sessions
-    if [[ -n $SSH_CONNECTION ]]; then
-      export EDITOR='vim'
-    else
-      export EDITOR='subl'
-    fi
-
-    # Preferred editor
-    export BUNDLER_EDITOR='subl'
-    export GIT_EDITOR='vim'
