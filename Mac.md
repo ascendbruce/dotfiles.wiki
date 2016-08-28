@@ -200,7 +200,7 @@ Path bar, Status bar 通通叫出來
 Preferences > General > Spring-loaded folders and windows >
 
 * 調到 Short
-* New finder windows show > 選擇 home dir
+* New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
 
 Preferences > Sidebar
 
