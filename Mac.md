@@ -146,10 +146,12 @@ Features > Calculator > Ignore thousands separator
 
 ### 改變 screenshot 圖片儲存位置
 
+放在 Dropbox 的原因是可以跨電腦共用，因為有時間戳記所以不太可能 conflicts
+
 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
 
-    mkdir -p ~/Pictures/Screenshots
-    defaults write com.apple.screencapture location ~/Pictures/Screenshots
+    mkdir -p ~/Dropbox/Photos/Screenshots
+    defaults write com.apple.screencapture location ~/Dropbox/Photos/Screenshots
     killall SystemUIServer
 
 ### 釋放記憶體 Service
