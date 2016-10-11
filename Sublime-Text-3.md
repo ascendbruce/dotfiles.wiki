@@ -253,3 +253,132 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 	]
 }
 ```
+
+### 最新的
+
+```
+{
+	"Seti_no_bar_undertabs": true,
+	"Seti_orange_button": true,
+	"Seti_tabs_small": true,
+	"bold_folder_labels": true,
+	"color_scheme": "Packages/Railscasts Extended/Railscasts Extended.tmTheme",
+	"detect_slow_plugins": false,
+	"fade_fold_buttons": false,
+	"file_exclude_patterns":
+	[
+		".DS_Store",
+		".tags",
+		".tags_sorted_by_file",
+		".gemtags",
+		"coverage/",
+		"reek.html",
+		"*.dump",
+		"log/*.log",
+		"rails_best_practices_output.html",
+		"/*.csv"
+	],
+	"find_selected_text": true,
+	"folder_exclude_patterns":
+	[
+		".git",
+		"spider",
+		"tmp/spider*"
+	],
+	"font_face": "Source Code Pro",
+	"font_size": 13.0,
+	"highlight_line": true,
+	"hot_exit": false,
+	"ignored_packages":
+	[
+		"BeautifyRuby",
+		"CTags",
+		"MarkdownEditing",
+		"Normalize Indentation",
+		"SublimeLinter",
+		"Vintage"
+	],
+	"indent_guide_options":
+	[
+		"draw_normal",
+		"draw_active"
+	],
+	"match_brackets": false,
+	"rulers":
+	[
+		100,
+		100.2
+	],
+	"scroll_past_end": true,
+	"show_full_path": true,
+	"tab_size": 2,
+	"theme": "Seti_orig.sublime-theme",
+	"translate_tabs_to_spaces": true,
+	"wide_caret": true
+}
+```
+
+
+```
+[
+  {"keys": ["super+shift+r"], "command": "reveal_in_side_bar"},
+  {"keys": ["super+k", "super+m"], "command": "chain", "args": { "commands": [ ["toggle_side_bar"], ["toggle_minimap"] ] } },
+  {"keys": ["super+b", "super+k"], "command": "toggle_minimap" },
+  {"keys": ["option+p"], "command": "side_bar_copy_path_absolute_from_project"},
+  {"keys": ["ctrl+shift+r"], "command": "reindent" , "args": {"single_line": false}},
+  {"keys": ["super+option+down"], "command": "navigate_to_definition" },
+  {"keys": ["super+option+up"], "command": "jump_prev" },
+  {"keys": ["super+option+b"], "command": "git_blame" },
+  {"keys": ["super+option+c"], "command": "git_raw", "args": { "command": "git checkout", "append_current_file": true } },
+  { "keys": ["super+alt+up"], "command": "jump_back" },
+  { "keys": ["super+alt+ctrl+down"], "command": "jump_forward" },
+  { "keys": ["super+alt+down"], "command": "goto_definition" }
+]
+```
+
+```
+{
+	"bootstrapped": true,
+	"in_process_packages":
+	[
+	],
+	"installed_packages":
+	[
+		"Alignment",
+		"API Blueprint",
+		"ApplySyntax",
+		"BeautifyRuby",
+		"BracketHighlighter",
+		"Chain of Command",
+		"CTags",
+		"CursorRuler",
+		"DashDoc",
+		"EditorConfig",
+		"Emmet",
+		"ERB-Sublime-Snippets",
+		"Git",
+		"GitGutter",
+		"GitHubinator",
+		"JSON Reindent",
+		"MarkdownEditing",
+		"Maybs Quit",
+		"Normalize Indentation",
+		"Package Control",
+		"PackageResourceViewer",
+		"Rails Latest Migration",
+		"Railscasts Extended",
+		"Related Files",
+		"RSpec",
+		"RuboCop",
+		"Seti_UI",
+		"SideBarEnhancements",
+		"SublimeLinter",
+		"TrailingSpaces"
+	],
+	"repositories":
+	[
+		"https://github.com/ascendbruce/ERB-Sublime-Snippets"
+	]
+}
+
+```
