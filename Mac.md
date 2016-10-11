@@ -93,34 +93,9 @@ Mac OSX 10.9 以上若遇到 `can't be opened because it is from an unidentified
 
 到 `System Preferences... > Security & Privacy` 允許該程式、或暫時允許任何程式安裝
 
-### Mac OSX 10.10 以上
-
-* 勾選 Sound > Sound Effects > Play feedback when volume is changed
-
 ### 改回 Old style sleep mode 以加快 wakeup 速度
 
 http://www.macworld.com/article/1053471/sleepmode.html
-
-### Yahoo Key Key
-
-> Mac OSX 10.9 以上建議改用自然輸入法。
-
-因為官方已經停止支援了，要看之後 Mac OS 是否繼續相容＆有沒有人接手，可能會有變化。
-
-1. 安裝 Yahoo Key Key 1.1 build 2535 (最後一版)
-2. 取消 Yahoo Key Key > Preference > update > Check on launch (反正都沒有支援了...)
-3. Phrase > Launch User Phrase Editor (並 Keep in Dock，方便以後追加)
-4. 匯入自定詞庫
-
-#### 偏好設定
-
-Input Methods: 只留 Smart Phonetic
-Candidates: horizontal
-highlight Color: Customized... > Tin (灰色)
-
-##### Phonetic
-勾選 Clear composing text with Esc key
-Selection Keys: asdfghjk
 
 ### Alfred
 
@@ -233,16 +208,6 @@ Preferences > Advanced >
 
 Notificaiton 通通關掉
 
-### Xmind
-
-Preferences > Keys
-
-* Edit title: return
-* Insert a subtopic: cmd+return
-* Insert a topic: shift+return
-
-> 後來推出的 [Coggle](https://coggle.it/) 更好用，但是是網頁版。
-
 ### System Preferences
 
 * General > Appearance > Graphite
@@ -260,13 +225,13 @@ Preferences > Keys
   1. English
   2. 繁體中文
   3. 簡體中文
+* Sound > Sound Effects > Play feedback when volume is changed
 * Keyboard > Key Repeat 跟 Delay Until Repeat 都拉到最右邊
 * Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
 * Keyboard > Keyboard Shortcuts > Application Shortcuts
-  * Input Source 兩個都打開
-  * All Application
-    * cmd+shift+m : Zoom
-    * cmd+shift+m : 縮放
+  * Input Source > Select the previous input source: cmd+space
+  * Input Source > Select next source in input menu: option+cmd+space
+  * Spotlight > Show Spotlight search: ctrl+option+space
   * Mission Control
     * ctrl+shift+← : Show notification center
   * LightPaper
