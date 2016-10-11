@@ -1,3 +1,5 @@
+單純列出我在用、可能還會考慮用的 App 們。
+
 * Alfred
 * AntiRSI
 * CCleaner
