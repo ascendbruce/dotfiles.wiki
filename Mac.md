@@ -35,6 +35,19 @@ http://www.macworld.com/article/1053471/sleepmode.html
 * General > Alfred Hotkey 改成 F1
 * Appearance > 選 Yosemite Custom (v3)
 
+### 新自然輸入法
+
+* 安裝後輸入金鑰、重開機、到輸入法列表加進來
+* General >
+  * CH/EN Switch Alert > 改成 ON
+  * Spacebar > 改選 Display Candidate Window
+* Candidates >
+  * Candidate List > 改成 Horizontal
+  * Up, Down, Left or Right key behavior for Candidate Window > 改 Switch page
+  * Candidate Selection > 改成 asdfzxcvb
+* Advanced >
+  * Display Input Code > 改 Pinyin
+
 ### 改變 screenshot 圖片儲存位置
 
 改到 Dropbox 下是為了可以跨電腦共用，反正有時間戳記所以不會 conflicts。
