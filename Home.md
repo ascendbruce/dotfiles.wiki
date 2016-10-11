@@ -117,6 +117,8 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * PowerPack > 載入 License
 * Advanced > Syncing > 設定 sync 資料夾
 * General > Alfred Hotkey 改成 F1
+* Features > Clipboard > 啟用
+* Features > 1Password > 考慮啟用
 * Appearance > 選 Yosemite Custom (v3)
 
 ### 新自然輸入法
