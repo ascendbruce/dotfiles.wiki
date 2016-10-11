@@ -8,7 +8,9 @@
 
 其中 Dropbox 與 1Password 要進早設定完成，才能方便登入各種服務。
 
-### 若遇到 `can't be opened because it is from an unidentified developer`
+### 若遇到無法安裝的 App
+
+錯誤訊息 `can't be opened because it is from an unidentified developer`
 
 到 `System Preferences... > Security & Privacy` 允許該程式、或暫時允許任何程式安裝
 
@@ -157,3 +159,15 @@ Preferences > Advanced >
 ### Skype
 
 Notifications 通通關掉
+
+### Source Tree
+
+[[Source Tree]]
+
+### iTerm 2
+
+[[iTerm2]]
+
+### Sublime Text 3
+
+[[Sublime Text 3]]
