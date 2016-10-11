@@ -179,9 +179,9 @@ Preferences > Advanced >
 
 見 [[Source Tree]]
 
-### iTerm 2
+### iTerm 2 與 command line 環境
 
-見 [[iTerm2]]
+見 [[iTerm2]] 與 [[ZSH and oh my zsh]]
 
 ### Sublime Text 3
 
