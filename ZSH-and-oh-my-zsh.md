@@ -1,21 +1,23 @@
 # Zsh and oh-my-zsh
 
-## Install oh-my-zsh
+## Setup oh-my-zsh
 
-https://github.com/ascendbruce/dotfiles/blob/master/setup-zsh.sh
+檢查是否有過期語法後，執行 https://github.com/ascendbruce/dotfiles/blob/master/setup-zsh.sh
 
-這個 script 會進行
+這個 script 會進行：
 
 * 安裝 oh-my-zsh
-* 套用 .zshrc 跟 .gemrc
+* 套用 .zshrc (包含 theme, plugins, alias 等設定) 跟 .gemrc
 * 安裝 zsh-syntax-highlighting plugin 的 dependancy
 * 安裝 git-prune plugin 的 dependancy
 
-plugin 列表： https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
+參考 plugin 列表：https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
 
 ## Command line tools
 
 ### subl
+
+雖然有 `stt` 可以用，`work` alias 還是需要用這個 command line tool
 
     ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
 
