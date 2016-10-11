@@ -1,6 +1,6 @@
 # 我的環境設定
 
-這個 wiki 是我的慣用環境設定，主要是重慣後需做的設定的備忘，因此步驟將相當省略，有 sync 服務的軟體也就不會提及了。
+這個 wiki 是我的慣用環境設定，主要是重慣後需做的設定的備忘，因此步驟將相當省略，也不會詳細解釋為何採用此設定，此外有 sync 服務的軟體就不會提及設定值了（例如 Chrome）。
 
 ## 基本順序
 
@@ -8,9 +8,183 @@
 2. 開啟 Dropbox 與 1Password
 3. 安裝設定 git
 4. 抓下本 dotfiles 專案並安裝設定 zsh
-5. 依照 GoRails 的 Rails 設定安裝教學
+5. 依照 GoRails 的 Rails 設定安裝
 6. 安裝其他要用的軟體
 
-## 授權說明
+# Mac 設定
+
+## 安裝軟體
+
+### 剛重灌後
+
+[Get Mac Apps](http://getmacapps.com/) 可快速勾選安裝一些常用的工具
+
+其中 Dropbox 與 1Password 要盡早設定完成，才能方便登入各種服務。
+
+### 若遇到無法安裝的 App
+
+錯誤訊息 `can't be opened because it is from an unidentified developer`
+
+到 `System Preferences... > Security & Privacy` 允許該程式、或暫時允許任何程式安裝
+
+## 系統設定調整
+
+### 改回 Old style sleep mode 以加快 wakeup 速度
+
+http://www.macworld.com/article/1053471/sleepmode.html
+
+### 改變 screenshot 圖片儲存位置
+
+改到 Dropbox 下是為了可以跨電腦共用，反正有時間戳記所以不會 conflicts。
+
+依照 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
+
+    mkdir -p ~/Dropbox/Photos/Screenshots
+    defaults write com.apple.screencapture location ~/Dropbox/Photos/Screenshots
+    killall SystemUIServer
+
+### 停用 Accent Picker
+
+停用以後，長按鍵盤時就會重複打字，而不是出現發音選項。
+
+    defaults write -g ApplePressAndHoldEnabled -bool false
+
+### 直接刪除檔案
+
+https://github.com/alexandroid/delete-immediately
+
+### 解除 iTunes play button 綁架
+
+http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
+
+### System Preferences
+
+* General > Appearance > Graphite
+* Accessibility > 
+  * Mouse & Trackpad > Trackpad Options... > Enable dragging > three fingers drag
+  * Zoom >
+    * 游標大小: 調整到與 System Preferences 右上角的 search box 同高
+    * 勾選 Use keyboard shortcuts to zoom
+    * 勾選 Use scroll gesture with modifier keys to zoom. modifier 選 Ctrl
+    * More Options... > When zoomed in, the screen image moves > Continuously with pointer
+* Mission Control > 
+  * Automatically rearrange spaces based on most recent use > 取消
+  * Displays have separate Spaces > 取消
+  * When switching to an application, switch to a Space with open windows for the application > 取消 (如此一來，switch 到 Finder 就不會亂跳 Space，按個 Cmd+N 就可在當前 Space 開新 finder 視窗)
+* Trackpad > 
+  * Silent clicking
+  * 進階手勢全開
+* Language
+  1. English
+  2. 繁體中文
+  3. 簡體中文
+* Sound > Sound Effects > Play feedback when volume is changed
+* Keyboard > Key Repeat 跟 Delay Until Repeat 都拉到最右邊
+* Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
+* Keyboard > Keyboard Shortcuts > Application Shortcuts
+  * Input Source > Select the previous input source: cmd+space
+  * Input Source > Select next source in input menu: option+cmd+space
+  * Spotlight > Show Spotlight search: ctrl+option+space
+  * LightPaper
+    * cmd+shift+[ : Next Document
+    * cmd+shift+] : Previous Document
+  * Ehon
+    * ↑ : Next Page
+    * ↓ : Previous Page
+* Internet Accounts
+  * 登入 iCloud
+  * 登入 Google 但只留下想 Sync 的服務
+    * Google Calendar：當次要 Calendar，因為有些共用日曆還是透過 Google
+    * Google Contact：設為主要 Contact，原因是使用 Gmail 往來 Emails 時就會自動更新 Google Contact，因此應該以這邊為主。手機上也要做此設定。
+* Network
+  1. `168.95.192.1` (如果是 HiNet 用戶)
+  2. `8.8.8.8`
+* Dictation & Speech
+  * System Voice : Tom (需要下載 Customize > US English Male > Tom)
+  * Speak selected text when the key is pressed : Option+Esc
+  * Announce the time : On the hour
+
+## 個別軟體設定調整
+
+### Calendar
+
+* Calendar.app > Preferences > General > Start week on > 改成 Monday
+
+### Alfred
+
+* PowerPack > 載入 License
+* Advanced > Syncing > 設定 sync 資料夾
+* General > Alfred Hotkey 改成 F1
+* Appearance > 選 Yosemite Custom (v3)
+
+### 新自然輸入法
+
+* 安裝後輸入金鑰、重開機、到輸入法列表加進來
+* General >
+  * CH/EN Switch Alert > 改成 ON
+  * Spacebar > 改選 Display Candidate Window
+* Candidates >
+  * Candidate List > 改成 Horizontal
+  * Up, Down, Left or Right key behavior for Candidate Window > 改 Switch page
+  * Candidate Selection > 改成 asdfzxcvb
+* Advanced >
+  * Display Input Code > 改 Pinyin
+
+### GitHub app
+
+* General > Remember open repository windows when quitting > 取消
+* General > Open repositories in a new window > 勾選
+* Advanced > Install Command Line Tools
+
+### Finder 設定
+
+拖到 sidebar:
+
+* Go > 按住 option > 出現 Library
+* Dropbox 等其他個人慣用資料夾
+
+Path bar, Status bar 通通叫出來
+
+Preferences > General > New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
+
+Preferences > Sidebar >
+
+* 隱藏 All my files
+* 顯示 home dir
+
+Preferences > Advanced >
+
+* Check “Show all filename extensions”
+* Uncheck “Show warning before changing an extension“
+* When performing a search > 選擇 “the current folder”
+
+### Go2Shell
+
+請使用官網版 <http://zipzapmac.com/go2shell>，如果已經裝 App Store 版，請先移除。
+
+官網版給的是安裝程式，調整參數：
+
+> * 選 iTerm2
+> * 指令改為 `cd %PATH%`
+
+安裝後後就會幫你放到 Finder 視窗工具列上。
+
+### Skype
+
+* Notifications 通通關掉
+
+### Source Tree
+
+見 [[Source Tree]]
+
+### iTerm 2
+
+見 [[iTerm2]]
+
+### Sublime Text 3
+
+見 [[Sublime Text 3]]
+
+# 授權說明
 
 <a rel="license" href="http://creativecommons.org/licenses/by/3.0/tw/"><img alt="創用 CC 授權條款" style="border-width:0" src="http://i.creativecommons.org/l/by/3.0/tw/88x31.png" /></a><br />本著作係採用 <a rel="license" href="http://creativecommons.org/licenses/by/3.0/tw/">創用 CC 姓名標示 3.0 台灣 授權條款</a> 授權.
