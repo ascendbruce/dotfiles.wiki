@@ -3,13 +3,12 @@
 ## Install Package Manager
 
 1. `View > Show Console` 把 Sublime Console 叫出來
-2. 把 https://sublime.wbond.net/installation 給的適合的版本的安裝指令貼進去執行
+2. 把 https://packagecontrol.io/installation 給的適合的版本的安裝指令貼進去執行
 
 ## Theme & Color Scheme
 
 * [Seti_UI](https://sublime.wbond.net/packages/Seti_UI) (Theme, 目前最推薦)
 * [Railscasts Extended](https://sublime.wbond.net/packages/Railscasts%20Extended) (Color Scheme, 目前推薦, 黑底暖色為主)
-* [Tomorrow Night Bright 改](https://github.com/ascendbruce/sublime-tomorrow-theme) (Color Scheme, 需手動安裝, 黑底冷色為主)
 
 ## 推薦的 Packages
 
