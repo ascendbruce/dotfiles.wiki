@@ -142,9 +142,3 @@ Notifications 通通關掉
   * System Voice : Tom (需要下載 Customize > US English Male > Tom)
   * Speak selected text when the key is pressed : Option+Esc
   * Announce the time : On the hour
-
-### 啟用 Trackpad 三指拖曳
-
-這是舊版 OSX 的手勢，可能比較少人用所以被放進無障礙輔助功能，但我覺得這個手勢很直覺，所以都會開
-
-https://support.apple.com/en-us/HT204609
