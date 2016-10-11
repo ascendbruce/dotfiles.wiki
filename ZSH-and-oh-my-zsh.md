@@ -33,6 +33,10 @@
 
 先裝 app 再從選單裝 command line tool
 
+### Heroku Toolbelt
+
+https://devcenter.heroku.com/articles/heroku-command-line
+
 ## Vim
 
 透過這兩個專案來安裝
