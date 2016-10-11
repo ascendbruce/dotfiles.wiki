@@ -5,7 +5,6 @@
 ## 目錄
 
 * [[Mac]]
-  * [[Chrome]]
   * [[Sublime Text 3]]
   * [[Source Tree]]
   * [[iTerm2]]
