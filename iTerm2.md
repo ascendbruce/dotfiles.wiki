@@ -28,7 +28,6 @@
 參考 [[Fonts]] 安裝 Source Code Pro
 
 * Source Code Pro 13 pt
-* Columns 100 x Rows 30
 
 ### Profiles > Window
 
@@ -54,4 +53,3 @@
 * 新增 `option` + `Backspace`：Send Hex Code > 填入 0x17 (砍掉一個 word)
 * 修改 `cmd` + `←`：Send Hex Code > 填入 0x01 (跳到行首)
 * 修改 `cmd` + `→`：Send Hex Code > 填入 0x05 (跳到行尾)
-* 新增 `F9`：Send Text > 填入 `next\n` (pry debug 時使用)
