@@ -6,53 +6,17 @@
 
 [Get Mac Apps](http://getmacapps.com/) 可快速勾選安裝一些常用的工具
 
-## CLI 工具
+其中 Dropbox 與 1Password 要進早設定完成，才能方便登入各種服務。
 
-* Heroku Toolbelt
-* Source Tree CLI Tool `stree`
-* Sublime Text CLI Tool `subl`
-* Kaleidoscope CLI Tool `ksdiff`
-
-## Dashboard widgets
-
-* 打開 Calendar.app > Preferences > General > Start week on 改成 Monday，這樣 widgets 也會跟著改
-* 中央氣象局溫度趨勢預報圖，用 Safari 打開後 Open in Dashboard
-
-## 其他設定
-
-Mac OSX 10.9 以上若遇到 `can't be opened because it is from an unidentified developer`
+### 若遇到 `can't be opened because it is from an unidentified developer`
 
 到 `System Preferences... > Security & Privacy` 允許該程式、或暫時允許任何程式安裝
+
+## 系統設定調整
 
 ### 改回 Old style sleep mode 以加快 wakeup 速度
 
 http://www.macworld.com/article/1053471/sleepmode.html
-
-### Alfred
-
-* PowerPack > 載入 License
-* Advanced > Syncing > 設定 sync 資料夾
-* General > Alfred Hotkey 改成 F1
-* Appearance > 選 Yosemite Custom (v3)
-
-### 新自然輸入法
-
-* 安裝後輸入金鑰、重開機、到輸入法列表加進來
-* General >
-  * CH/EN Switch Alert > 改成 ON
-  * Spacebar > 改選 Display Candidate Window
-* Candidates >
-  * Candidate List > 改成 Horizontal
-  * Up, Down, Left or Right key behavior for Candidate Window > 改 Switch page
-  * Candidate Selection > 改成 asdfzxcvb
-* Advanced >
-  * Display Input Code > 改 Pinyin
-
-### GitHub app
-
-* General > Remember open repository windows when quitting > 取消
-* General > Open repositories in a new window > 勾選
-* Advanced > Install Command Line Tools
 
 ### 改變 screenshot 圖片儲存位置
 
@@ -64,56 +28,19 @@ http://www.macworld.com/article/1053471/sleepmode.html
     defaults write com.apple.screencapture location ~/Dropbox/Photos/Screenshots
     killall SystemUIServer
 
-## 停用 Accent Picker
+### 停用 Accent Picker
 
 停用以後，長按鍵盤時就會重複打字，而不是出現發音選項。
 
     defaults write -g ApplePressAndHoldEnabled -bool false
 
-## 直接刪除檔案
+### 直接刪除檔案
 
 https://github.com/alexandroid/delete-immediately
 
-## 解除 iTunes play button 綁架
+### 解除 iTunes play button 綁架
 
 http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
-
-### Finder 設定
-
-拖到 sidebar:
-
-* Go > 按住 option > 出現 Library
-* Dropbox 等其他個人慣用資料夾
-
-Path bar, Status bar 通通叫出來
-
-Preferences > General > New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
-
-Preferences > Sidebar >
-
-* 隱藏 All my files
-* 顯示 home dir
-
-Preferences > Advanced >
-
-* Check “Show all filename extensions”
-* Uncheck “Show warning before changing an extension“
-* When performing a search > 選擇 “the current folder”
-
-### Go2Shell
-
-請使用官網版 <http://zipzapmac.com/go2shell>，如果已經裝 App Store 版，請先移除。
-
-官網版給的是安裝程式，調整參數：
- 
-> * 選 iTerm2
-> * 指令改為 `cd %PATH%`
-
-安裝後後就會幫你放到 Finder 視窗工具列上。
-
-### Skype
-
-Notifications 通通關掉
 
 ### System Preferences
 
@@ -161,3 +88,72 @@ Notifications 通通關掉
   * System Voice : Tom (需要下載 Customize > US English Male > Tom)
   * Speak selected text when the key is pressed : Option+Esc
   * Announce the time : On the hour
+
+## 個別軟體設定調整
+
+### Calendar
+
+* Calendar.app > Preferences > General > Start week on > 改成 Monday
+
+### Alfred
+
+* PowerPack > 載入 License
+* Advanced > Syncing > 設定 sync 資料夾
+* General > Alfred Hotkey 改成 F1
+* Appearance > 選 Yosemite Custom (v3)
+
+### 新自然輸入法
+
+* 安裝後輸入金鑰、重開機、到輸入法列表加進來
+* General >
+  * CH/EN Switch Alert > 改成 ON
+  * Spacebar > 改選 Display Candidate Window
+* Candidates >
+  * Candidate List > 改成 Horizontal
+  * Up, Down, Left or Right key behavior for Candidate Window > 改 Switch page
+  * Candidate Selection > 改成 asdfzxcvb
+* Advanced >
+  * Display Input Code > 改 Pinyin
+
+### GitHub app
+
+* General > Remember open repository windows when quitting > 取消
+* General > Open repositories in a new window > 勾選
+* Advanced > Install Command Line Tools
+
+### Finder 設定
+
+拖到 sidebar:
+
+* Go > 按住 option > 出現 Library
+* Dropbox 等其他個人慣用資料夾
+
+Path bar, Status bar 通通叫出來
+
+Preferences > General > New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
+
+Preferences > Sidebar >
+
+* 隱藏 All my files
+* 顯示 home dir
+
+Preferences > Advanced >
+
+* Check “Show all filename extensions”
+* Uncheck “Show warning before changing an extension“
+* When performing a search > 選擇 “the current folder”
+
+### Go2Shell
+
+請使用官網版 <http://zipzapmac.com/go2shell>，如果已經裝 App Store 版，請先移除。
+
+官網版給的是安裝程式，調整參數：
+
+> * 選 iTerm2
+> * 指令改為 `cd %PATH%`
+
+安裝後後就會幫你放到 Finder 視窗工具列上。
+
+### Skype
+
+Notifications 通通關掉
