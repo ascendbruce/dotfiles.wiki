@@ -1,78 +1,10 @@
 # Mac 設定
+
 ## 安裝軟體
-
-內建的就不列了，有些要用到時自然會裝的也不介紹了。
-
-### 超推薦要裝 - 一般性
-
-| Name         | Description
-|:-------------|:-----------------------------
-| AntiRSI      | 防止電腦職業病 (付費)
-| Alfred       | 快速指令列，想像是 Spot Light 加強版
-| Magican      | 具有「完整移除 app」的功能，其他的功能就都沒啥用
-
-### 超推薦要裝 - 開發者
-
-| Name         | Description
-|:-------------|:-----------------------------
-| Go2Shell     | 打開 Terminal app 並跳到 Finder 目前所在位置
-| Kaleidoscope | Mac 上最好用的 Diff 軟體 (付費)
-| SourceTree   | Mac 上堪用的 git GUI client，但他有一個已知問題，請參考 [小黑方框同時欄位消失](http://ascendbruce.logdown.com/posts/171384-sourcetree-file-list-disappear-with-a-little-black-box)
-| Sequel Pro   | MySQL client，也可以透過 SSH 登入遠端的 server，這樣就不用裝 phpmyadmin 了。但須注意他的 CSV 匯出格式有問題，不要用！
 
 ### 剛重灌後
 
 [Get Mac Apps](http://getmacapps.com/) 可快速勾選安裝一些常用的工具
-
-### 其他
-
-自己去找介紹，依字母排序。
-
-* Adium
-* Anvil
-* CCleaner
-* CheatSheet
-* BetterTouchTool 或 Cinch 或 Flexiglass
-* CleanMyDrive
-* CocoaRestClient 或 RestClient
-* Dash
-* Diskeeper
-* Dropbox
-* Ehon
-* FileZilla
-* Firefox
-* Fugu
-* Gemini 或 Twins Mini (Gemini 比較好用)
-* Google Chrome
-* iStat Menus
-* iTerm
-* iUnarchive
-* JewelryBox
-* Mou
-* OnyX
-* p4merge
-* Picasa
-* SelfControl
-* SetEXIFData
-* Shortcat
-* Shuttie
-* Sikuli-IDE
-* Simple Comic
-* Skitch
-* Skype
-* Songbird
-* Steam
-* Store News
-* Sublime Text 2
-* Super Video Converter
-* The Unarchiver
-* RescueTime 或 Timing
-* TorBrowser
-* Transmission
-* VirtualBox
-* VLC
-* XQuartz
-
 
 ## CLI 工具
 
@@ -83,7 +15,6 @@
 
 ## Dashboard widgets
 
-* [Minutes](http://minutes.en.softonic.com/mac) 倒數計時
 * 打開 Calendar.app > Preferences > General > Start week on 改成 Monday，這樣 widgets 也會跟著改
 * 中央氣象局溫度趨勢預報圖，用 Safari 打開後 Open in Dashboard
 
@@ -99,47 +30,26 @@ http://www.macworld.com/article/1053471/sleepmode.html
 
 ### Alfred
 
-Appearance
-
-* Dark and Smooth
-* Hide Hat on Alfred window
-
-Features > Calculator > Ignore thousands separator
-
-
-### Dock 空白
-
-在 Console 下
-
-    defaults write com.apple.dock persistent-apps -array-add '{tile-data={}; tile-type="spacer-tile";}'
-
-數量夠了後
-
-    killall Dock
-
-> Mac OSX 10.10 這招似乎不管用
+* PowerPack > 載入 License
+* Advanced > Syncing > 設定 sync 資料夾
+* General > Alfred Hotkey 改成 F1
+* Appearance > 選 Yosemite Custom (v3)
 
 ### 改變 screenshot 圖片儲存位置
 
-放在 Dropbox 的原因是可以跨電腦共用，因為有時間戳記所以不太可能 conflicts
+改到 Dropbox 下是為了可以跨電腦共用，反正有時間戳記所以不會 conflicts。
 
-https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
+依照 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
 
     mkdir -p ~/Dropbox/Photos/Screenshots
     defaults write com.apple.screencapture location ~/Dropbox/Photos/Screenshots
     killall SystemUIServer
 
-### 釋放記憶體 Service
+## 停用 Accent Picker
 
-1. 參考 [快樂小藥師-如何釋放mac的記憶體](http://mulicia.pixnet.net/blog/post/28075876-%E5%A6%82%E4%BD%95%E9%87%8B%E6%94%BEmac%E7%9A%84%E8%A8%98%E6%86%B6%E9%AB%94)
-2. Application 限 Finder
-3. 命名為 "Purge Memory"
+停用以後，長按鍵盤時就會重複打字，而不是出現發音選項。
 
-或是去下載 Memory Clean.app
-
-或想要手動清除時，在 terminal 打
-
-    purge
+    defaults write -g ApplePressAndHoldEnabled -bool false
 
 ## 直接刪除檔案
 
@@ -149,40 +59,21 @@ https://github.com/alexandroid/delete-immediately
 
 http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
 
-### OnyX
-
-* Parameters
-  * General
-    * 勾選 Remove the alert message on first opening applications downloaded from the internet
-    > 還在裝機的時候可以先不勾，因為這段時間會大量的下載、安裝軟體，比較容易手誤
-    * 取消 Turn on Accent Picker from the keyboard
-    > 避免長按時出現發音選項，會阻止方向鍵持續移動，取消後需要重開機。
-  * Dock
-    * Appearance 選 2D with transparency effect
-    * 勾選 Use transparent icons for hidden applications
-
-### Finder
+### Finder 設定
 
 拖到 sidebar:
 
 * Go > 按住 option > 出現 Library
 * Dropbox 等其他個人慣用資料夾
 
-拖到 toolbar
-
-* Disk Utility
-
 Path bar, Status bar 通通叫出來
 
-Preferences > General > Spring-loaded folders and windows >
+Preferences > General > New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
 
-* 調到 Short
-* New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
-
-Preferences > Sidebar
+Preferences > Sidebar >
 
 * 隱藏 All my files
-* 勾選 home dir
+* 顯示 home dir
 
 Preferences > Advanced >
 
@@ -190,37 +81,38 @@ Preferences > Advanced >
 * Uncheck “Show warning before changing an extension“
 * When performing a search > 選擇 “the current folder”
 
-
 ### Go2Shell
 
 請使用官網版 <http://zipzapmac.com/go2shell>，如果已經裝 App Store 版，請先移除。
 
-官網版給的是安裝程式，執行後就會幫你放到 Finder 視窗工具列上。
-
-舊版設定
-
-> 在 Terminal 執行 `open -a Go2Shell --args config`，會跳出 Preferences
-> 
+官網版給的是安裝程式，調整參數：
+ 
 > * 選 iTerm2
 > * 指令改為 `cd %PATH%`
 
+安裝後後就會幫你放到 Finder 視窗工具列上。
+
 ### Skype
 
-Notificaiton 通通關掉
+Notifications 通通關掉
 
 ### System Preferences
 
 * General > Appearance > Graphite
-* Accessibility > Zoom
-  * 游標大小: 調整到與 System Preferences 右上角的 search box 同高
-  * 勾選 Use keyboard shortcuts to zoom
-  * 勾選 Use scroll gesture with modifier keys to zoom. modifier 選 Ctrl
-  * More Options... > When zoomed in, the screen image moves > Continuously with pointer
+* Accessibility > 
+  * Mouse & Trackpad > Trackpad Options... > Enable dragging > three fingers drag
+  * Zoom >
+    * 游標大小: 調整到與 System Preferences 右上角的 search box 同高
+    * 勾選 Use keyboard shortcuts to zoom
+    * 勾選 Use scroll gesture with modifier keys to zoom. modifier 選 Ctrl
+    * More Options... > When zoomed in, the screen image moves > Continuously with pointer
 * Mission Control > 
   * Automatically rearrange spaces based on most recent use > 取消
   * Displays have separate Spaces > 取消
   * When switching to an application, switch to a Space with open windows for the application > 取消 (如此一來，switch 到 Finder 就不會亂跳 Space，按個 Cmd+N 就可在當前 Space 開新 finder 視窗)
-* Trackpad 手勢全開
+* Trackpad > 
+  * Silent clicking
+  * 進階手勢全開
 * Language
   1. English
   2. 繁體中文
@@ -232,8 +124,6 @@ Notificaiton 通通關掉
   * Input Source > Select the previous input source: cmd+space
   * Input Source > Select next source in input menu: option+cmd+space
   * Spotlight > Show Spotlight search: ctrl+option+space
-  * Mission Control
-    * ctrl+shift+← : Show notification center
   * LightPaper
     * cmd+shift+[ : Next Document
     * cmd+shift+] : Previous Document
@@ -246,7 +136,7 @@ Notificaiton 通通關掉
     * Google Calendar：當次要 Calendar，因為有些共用日曆還是透過 Google
     * Google Contact：設為主要 Contact，原因是使用 Gmail 往來 Emails 時就會自動更新 Google Contact，因此應該以這邊為主。手機上也要做此設定。
 * Network
-  1. `168.95.192.1`
+  1. `168.95.192.1` (如果是 HiNet 用戶)
   2. `8.8.8.8`
 * Dictation & Speech
   * System Voice : Tom (需要下載 Customize > US English Male > Tom)
