@@ -2,35 +2,16 @@
 
 ## Install oh-my-zsh
 
-參考 [oh-my-zsh 的 The automatic installer](https://github.com/robbyrussell/oh-my-zsh#the-automatic-installer-do-you-trust-me) 小節安裝，目前的指令如下：
+https://github.com/ascendbruce/dotfiles/blob/master/setup-zsh.sh
 
-    curl -L http://install.ohmyz.sh | sh
+這個 script 會進行
 
-他應該也會順便幫你把 default shell 改成 zsh
+* 安裝 oh-my-zsh
+* 套用 .zshrc 跟 .gemrc
+* 安裝 zsh-syntax-highlighting plugin 的 dependancy
+* 安裝 git-prune plugin 的 dependancy
 
-## Plugins
-
-### 內建 plugins
-
-* `bundler`: 會自動幫你加上 `bundle exec`
-* `sublime`: 增加 `st` 跟 `stt` 兩個指令。`st` 幾乎可取代官方的 `subl` 指令
-* 可以到官方 wiki 找 plugins 用法、也可以看其原始碼來了解用法 https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
-
-### zsh-syntax-highlighting
-
-Follow https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md#oh-my-zsh
-
-### git-prune
-
-Follow https://github.com/Seinh/git-prune
-
-## 套用 .zshrc
-
-套用 https://github.com/ascendbruce/dotfiles/blob/master/.zshrc
-
-> 我使用 gentoo theme，因為這個最類似傳統的 linux prompt，且速度快。
->
-> 有人喜歡 agnoster (常見特徵是藍色底的路徑箭頭、漂亮的 git 提示 icon)，但開啟比較慢所以我不喜歡。
+plugin 列表： https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
 
 ## Command line tools
 
@@ -40,7 +21,7 @@ Follow https://github.com/Seinh/git-prune
 
 ### github
 
-先裝 app 再從選單裝 command line tool
+先裝 app 再從偏好設定 > Advanced 裡裝 command line tool
 
 ### stree
 
