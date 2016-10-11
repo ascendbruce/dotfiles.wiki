@@ -19,9 +19,8 @@
 
 ### Profiles > Colors
 
-下載並匯入 [Tomorrow Night Bright.itermcolors](https://github.com/chriskempson/tomorrow-theme/blob/master/iTerm2/Tomorrow%20Night%20Bright.itermcolors)
-
-* 從 Load Presets... 下拉選單中選擇 Tomorrow Night Bright (如果只用內建的，可用 Tango Dark)
+* Load Presets... > import > 匯入 [Tomorrow Night Bright.itermcolors](https://github.com/chriskempson/tomorrow-theme/blob/master/iTerm2/Tomorrow%20Night%20Bright.itermcolors) (事先下載到 Dropbox 存起來以後可以重複用)
+* Load Presets... > 選擇 Tomorrow Night Bright
 
 ### Profiles > Text
 
