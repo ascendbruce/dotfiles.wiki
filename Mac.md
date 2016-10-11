@@ -48,6 +48,12 @@ http://www.macworld.com/article/1053471/sleepmode.html
 * Advanced >
   * Display Input Code > 改 Pinyin
 
+### GitHub app
+
+* General > Remember open repository windows when quitting > 取消
+* General > Open repositories in a new window > 勾選
+* Advanced > Install Command Line Tools
+
 ### 改變 screenshot 圖片儲存位置
 
 改到 Dropbox 下是為了可以跨電腦共用，反正有時間戳記所以不會 conflicts。
