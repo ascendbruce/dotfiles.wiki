@@ -25,9 +25,9 @@
 * Related Files
 * RSpec
 * Seti_UI
-* CTags
 * ERB_Snippets (if, ife, else, end, lt 等 snippets)
 * SideBarEnhancements
+* TrailingSpaces
 * Color Highlighter
 
 ### 未整理
@@ -56,7 +56,6 @@
 * SublimeLinter
 * SublimeREPL
 * Tomorrow Color Schemes
-* TrailingSpaces
 
 # Package Settings
 
