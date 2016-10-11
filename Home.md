@@ -21,6 +21,8 @@
 
 其中 Dropbox 與 1Password 要盡早設定完成，才能方便登入各種服務。
 
+我不定期會更新 [[App 備忘]] 列表，可以參考。
+
 ### 若遇到無法安裝的 App
 
 錯誤訊息 `can't be opened because it is from an unidentified developer`
