@@ -179,8 +179,8 @@ Preferences > Advanced >
 
 官網版給的是安裝程式，調整參數：
 
-> * 選 iTerm2
-> * 指令改為 `cd %PATH%`
+* 選 iTerm2
+* 指令改為 `cd %PATH%`
 
 安裝後後就會幫你放到 Finder 視窗工具列上。
 
@@ -190,15 +190,15 @@ Preferences > Advanced >
 
 ### Source Tree
 
-見 [[Source Tree]]
+* 見 [[Source Tree]]
 
 ### iTerm 2 與 command line 環境
 
-見 [[iTerm2]] 與 [[ZSH and oh my zsh]]
+* 見 [[iTerm2]] 與 [[ZSH and oh my zsh]]
 
 ### Sublime Text 3
 
-見 [[Sublime Text 3]]
+* 見 [[Sublime Text 3]]
 
 # 授權說明
 
