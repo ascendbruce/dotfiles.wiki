@@ -8,7 +8,7 @@
 2. 開啟 Dropbox 與 1Password
 3. 安裝設定 git
 4. 抓下本 dotfiles 專案並安裝設定 zsh
-5. 依照 GoRails 的 Rails 設定安裝
+5. 依照 GoRails 的教學設定安裝 Rails
 6. 安裝其他要用的軟體
 
 # Mac 設定
