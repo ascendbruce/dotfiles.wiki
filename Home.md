@@ -62,6 +62,7 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 ### System Preferences
 
 * General > Appearance > Graphite
+* Dock > Double-click a windows' title bar to > 選 minimize
 * Accessibility > 
   * Mouse & Trackpad > Trackpad Options... > Enable dragging > three fingers drag
   * Zoom >
