@@ -1,24 +1,31 @@
 單純列出我在用、可能還會考慮用的 App 們。
 
-* Alfred
+* 1Password
 * AntiRSI
+* Atom
+* Be Focused Pro
 * CCleaner
 * CleanMyDrive
 * CocoaRestClient
 * DaisyDisk
 * Dash
 * Dropbox
+* duet
 * FileZilla
 * Firefox
+* Fluid
 * Gemini
 * Go2Shell
 * Google Chrome
 * HyperDock
 * iTerm 2
 * Kaleidoscope
+* LibreOffice
 * Mou
+* MWebAlfred
 * OnyX
 * Picasa
+* Pomodoro One
 * PSequel
 * RescueTime
 * SelfControl
@@ -26,6 +33,7 @@
 * SetEXIFData
 * Shortcat
 * Shuttie
+* Simplenote
 * Skitch
 * Skype
 * SourceTree
