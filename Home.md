@@ -61,6 +61,8 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 
 ### System Preferences
 
+這份設定大至上以 macOS 10.12 Sierra 為基準，其他版本上的文字、選項不一樣是正常的。
+
 * General > Appearance > Graphite
 * Dock > 
   * Minimize windows using > 選 Scale effect
