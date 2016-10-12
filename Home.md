@@ -189,6 +189,14 @@ Preferences > Advanced >
 
 安裝後後就會幫你放到 Finder 視窗工具列上。
 
+### AntiRSI
+
+* Micro Pause Duration > 拉到最左邊 = not in use
+* Time Between Breaks > 50 minutes
+* Work Break Duration > 10 minutes
+* 勾選 Start AntiRSI on system startup
+* 取消勾選 Show status in menu bar
+
 ### Skype
 
 * Notifications 通通關掉
