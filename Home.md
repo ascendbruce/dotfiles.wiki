@@ -76,10 +76,18 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * Trackpad > 
   * Silent clicking
   * 進階手勢全開
-* Language
-  1. English
-  2. 繁體中文
-  3. 簡體中文
+* Language & Region >
+  * Preferred langauges >
+    1. English
+    2. 繁體中文
+    3. 簡體中文
+  * First day of week > Monday
+  * Advanced >
+    * 把各種日期格式都改成接近 ISO8601 的格式 (YYYY-MM-DD)
+* Date & Time >
+  * Clock >
+    * 勾選 Show date
+    * 勾選 Announce the time > On the hour
 * Sound > Sound Effects > Play feedback when volume is changed
 * Keyboard > Key Repeat 跟 Delay Until Repeat 都拉到最右邊
 * Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
@@ -104,7 +112,6 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * Dictation & Speech
   * System Voice : Tom (需要下載 Customize > US English Male > Tom)
   * Speak selected text when the key is pressed : Option+Esc
-  * Announce the time : On the hour
 
 ## 個別軟體設定調整
 
