@@ -21,6 +21,7 @@
 * Razer Synapse
 * uplay
 * Origin
+* Gopher360
 
 # 個別程式設定
 
