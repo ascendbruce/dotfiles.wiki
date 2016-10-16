@@ -5,10 +5,11 @@
 * Settings > Update & security > 
   * Change active hours > 改成 4PM to 4AM
   * Restart Option > 關閉
-* Settings > Time & language > Region & language > 新增並排序為英文、中文、日文
-* Control Panel > Clock, Language, and Region > Language > Advanced settings >
-  * Override for display language > 選 English
-  * Override for default input method > 選新自然輸入法 (要先安裝)
+* Control Panel > Clock, Language, and Region > Language >
+  * 新增並排序為英文、中文、日文
+  * Advanced settings >
+    * Override for display language > 選 English
+    * Override for default input method > 選新自然輸入法 (要先安裝)
 
 # 安裝應用程式
 
