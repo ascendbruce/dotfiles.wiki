@@ -146,7 +146,7 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 ### Dropbox
 
 * 安裝時
-  * 不要給系統密碼、不要給 Accessibility 權限，如果已經給了，請移除重裝 [原因](http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/)
+  * 不要給系統密碼、不要給 Accessibility 權限，如果已經給了，請移除重裝。[原因](http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/)
   * 不要開 Camera upload
 * General > Dropbox badge > 選 Never show
 
@@ -178,18 +178,15 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 
 Path bar, Status bar 通通叫出來
 
-Preferences > General > New finder windows show > 選擇 Download (我打開 Finder 最常見的情境)
-
-Preferences > Sidebar >
-
-* 隱藏 All my files
-* 顯示 home dir
-
-Preferences > Advanced >
-
-* Check “Show all filename extensions”
-* Uncheck “Show warning before changing an extension“
-* When performing a search > 選擇 “the current folder”
+* Preferences > 
+  * General > New finder windows show > 選擇 Download (是我打開 Finder 最常見的情境)
+  * Sidebar >
+    * 隱藏 All my files
+    * 顯示 home dir
+  * Advanced >
+    * Check “Show all filename extensions”
+    * Uncheck “Show warning before changing an extension“
+    * When performing a search > 選擇 “the current folder”
 
 ### Go2Shell
 
