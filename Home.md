@@ -7,7 +7,7 @@
 ## 基本順序
 
 1. 用 GetMacApps 安裝
-2. 開啟 Dropbox 與 1Password
+2. 開啟 Dropbox 與 1Password (安裝 Dropbox 時 **不要** 給系統密碼)
 3. 安裝設定 git
 4. 抓下本 dotfiles 專案並安裝設定 zsh
 5. 依照 GoRails 的教學設定安裝 Rails
@@ -142,6 +142,13 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * Features > Clipboard > 啟用
 * Features > 1Password > 考慮啟用
 * Appearance > 選 Yosemite Custom (v3)
+
+### Dropbox
+
+* 安裝時
+  * 不要給系統密碼、不要給 Accessibility 權限，如果已經給了，請移除重裝 [原因](http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/)
+  * 不要開 Camera upload
+* General > Dropbox badge > 選 Never show
 
 ### 新自然輸入法
 
