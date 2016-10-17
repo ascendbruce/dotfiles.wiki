@@ -126,6 +126,10 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 
 * Calendar.app > Preferences > General > Start week on > 改成 Monday
 
+### iTunes
+
+* Preferences > General > Notifications > 取消勾選 When song changes
+
 ### Chrome
 
 * Chrome 選單 > Warn Before Quitting > 勾選
