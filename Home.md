@@ -143,11 +143,18 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * Features > 1Password > 考慮啟用
 * Appearance > 選 Yosemite Custom (v3)
 
+### HyperDock
+
+* Window Management >
+  * Snap windows when dragging to screen edges > Dely (near screen border) > 改 99
+  * 取消勾選 Scroll a window's titlebar to snap & change space
+
 ### Dropbox
 
 * 安裝時
   * 不要給系統密碼、不要給 Accessibility 權限，如果已經給了，請移除重裝。[原因](http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/)
   * 不要開 Camera upload
+  * 不要開 Screenshot upload
 * General > Dropbox badge > 選 Never show
 
 ### 新自然輸入法
