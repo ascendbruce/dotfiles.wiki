@@ -76,6 +76,7 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
     * 勾選 Use keyboard shortcuts to zoom
     * 勾選 Use scroll gesture with modifier keys to zoom. modifier 選 Ctrl
     * More Options... > When zoomed in, the screen image moves > Continuously with pointer
+  * Speech > Speak selected text when the key is pressed > Option+Esc
 * Mission Control > 
   * Automatically rearrange spaces based on most recent use > 取消
   * Displays have separate Spaces > 取消
@@ -116,9 +117,6 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * Network
   1. `168.95.192.1` (如果是 HiNet 用戶)
   2. `8.8.8.8`
-* Dictation & Speech
-  * System Voice : Tom (需要下載 Customize > US English Male > Tom)
-  * Speak selected text when the key is pressed : Option+Esc
 
 ## 個別軟體設定調整
 
