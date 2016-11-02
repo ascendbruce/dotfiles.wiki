@@ -29,6 +29,12 @@
 
 先裝 app 再從選單裝 command line tool
 
+如果出現錯誤的話，試試看：
+
+```
+ln -s /Applications/SourceTree.app/Contents/Resources/stree /usr/local/bin/
+```
+
 ### ksdiff
 
 先裝 app 再從選單裝 command line tool
