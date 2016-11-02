@@ -99,16 +99,19 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 * Sound > Sound Effects > Play feedback when volume is changed
 * Keyboard > Key Repeat 跟 Delay Until Repeat 都拉到最右邊
 * Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
-* Keyboard > Keyboard Shortcuts > Application Shortcuts
-  * Input Source > Select the previous input source: cmd+space
-  * Input Source > Select next source in input menu: option+cmd+space
+* Keyboard > Keyboard Shortcuts >
+  * Input Source > 
+    * Select the previous input source: cmd+space
+    * Select next source in input menu: option+cmd+space
   * Spotlight > Show Spotlight search: ctrl+option+space
-  * LightPaper
-    * cmd+shift+[ : Next Document
-    * cmd+shift+] : Previous Document
-  * Ehon
-    * ↑ : Next Page
-    * ↓ : Previous Page
+  * Accessibility > 取消所有快速鍵 (目前用不到，且會跟我的 Alfred 快速鍵衝突)
+  * Application Shortcuts >
+    * LightPaper
+      * cmd+shift+[ : Next Document
+      * cmd+shift+] : Previous Document
+    * Ehon
+      * ↑ : Next Page
+      * ↓ : Previous Page
 * Internet Accounts
   * 登入 iCloud
   * 登入 Google 但只留下想 Sync 的服務
