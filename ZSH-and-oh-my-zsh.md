@@ -55,3 +55,7 @@ https://devcenter.heroku.com/articles/heroku-command-line
 
 * https://github.com/tpope/vim-bundler
 * https://github.com/tpope/vim-rails
+
+# 其他
+
+* 值得參考的懶人包 https://hackernoon.com/macbook-my-command-line-utilities-f8a121c3b019#.2wl9pwie1
