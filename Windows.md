@@ -31,7 +31,8 @@
 * uplay
 * Origin
 * Gopher360
-* 新自然輸入法
+* AutoHotkey
+* 新自然輸入法 (免費版會一直跳廣告干擾遊戲體驗，請斟酌使用)
 
 # 個別程式設定
 
@@ -46,3 +47,7 @@
   * 方向鍵切換候選字/詞設定 > 切換整頁
   * 空白鍵功能 > 開啟候選列表
 * 視窗設定 > 輸入視窗 > Windows游標跟隨模式
+
+## AutoHotkey
+
+* 使用這個 script 可以模擬出 cmd+c, cmd+v 等 mac style 快速鍵 https://gist.github.com/ascendbruce/677c3169259c975259045f905cd889d6
