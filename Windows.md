@@ -6,9 +6,13 @@
 
 # Windows 設定
 
-* Settings > Update & security > 
-  * Change active hours > 改成 4PM to 4AM
-  * Restart Option > 關閉
+* Settings
+  * Update & security > 
+    * Change active hours > 改成 4PM to 4AM
+    * Restart Option > 關閉
+  * Time & language > Region & language > 
+    * Add a language > 中文(簡體) > 中文(中華人民共和國)
+    * 中文(中華人民共和國) > Options > Microsoft Pinyin > Options > Character set > select "Traditional Chinese"
 * Control Panel > Clock, Language, and Region > Language >
   * 新增並排序為英文、中文、日文
   * Advanced settings >
@@ -32,21 +36,16 @@
 * Origin
 * Gopher360
 * AutoHotkey
-* 新自然輸入法 (免費版會一直跳廣告干擾遊戲體驗，請斟酌使用)
 
 # 個別程式設定
+
+## Avast
+
+* 設定 > 勾選 無訊息模式
 
 ## Steam
 
 * Settings > Interface > 打勾 Display Steam URL address bar when available
-
-## 新自然輸入法
-
-* 輸入設定 > 
-  * 中英切換 > Caps Lock
-  * 方向鍵切換候選字/詞設定 > 切換整頁
-  * 空白鍵功能 > 開啟候選列表
-* 視窗設定 > 輸入視窗 > Windows游標跟隨模式
 
 ## AutoHotkey
 
