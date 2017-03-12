@@ -6,8 +6,8 @@
 
 ## 基本順序
 
-1. 用 GetMacApps 安裝
-2. 開啟 Dropbox 與 1Password (安裝 Dropbox 時 **不要** 給系統密碼)
+1. 用 GetMacApps 安裝常見軟體
+2. 單獨安裝並開啟 1Password
 3. 安裝設定 git
 4. 抓下本 dotfiles 專案並安裝設定 zsh
 5. 依照 GoRails 的教學設定安裝 Rails
@@ -21,7 +21,9 @@
 
 [Get Mac Apps](http://getmacapps.com/) 可快速勾選安裝一些常用的工具
 
-其中 Dropbox 與 1Password 要盡早設定完成，才能方便登入各種服務。
+其中 1Password 要盡早設定完成，才能方便登入各種服務。
+
+安裝 Dropbox 時 **不要** 給系統密碼。原因: http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/
 
 我不定期會更新 [[Apps 備忘]] 列表，可以參考。
 
