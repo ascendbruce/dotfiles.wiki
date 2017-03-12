@@ -35,7 +35,6 @@
 * Razer Synapse
 * uplay
 * Origin
-* Gopher360
 * AutoHotkey
 
 # 個別程式設定
