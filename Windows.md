@@ -31,6 +31,7 @@
 
 目前還得另外裝的程式
 
+* 1Password
 * Razer Synapse
 * uplay
 * Origin
