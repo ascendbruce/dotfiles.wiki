@@ -13,10 +13,12 @@
   * Time & language > Region & language > 
     * Add a language > 中文(簡體) > 中文(中華人民共和國)
     * 中文(中華人民共和國) > Options > Microsoft Pinyin > Options > Character set > select "Traditional Chinese"
-* Control Panel > Clock, Language, and Region > Language >
-  * 新增並排序為英文、中文、日文
-  * Advanced settings >
-    * Override for display language > 選 English
+* Control Panel > Clock, Language, and Region >
+  * Language >
+    * 新增並排序為英文、中文、日文
+    * Advanced settings >
+      * Override for display language > 選 English
+  * Region > Administrative > Language for non-Unicode programs > 改成 "Japanese (Japan)"
 
 # 安裝應用程式
 
