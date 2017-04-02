@@ -123,6 +123,12 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
   1. `168.95.192.1` (如果是 HiNet 用戶)
   2. `8.8.8.8`
 
+### MIDI 設定
+
+Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
+
+拿出所有支援 96kHz 的 DAC 裝置，也依照上述方法改
+
 ## 個別軟體設定調整
 
 ### Calendar
