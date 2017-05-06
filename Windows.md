@@ -13,12 +13,14 @@
   * Time & language > Region & language > 
     * Add a language > 中文(簡體) > 中文(中華人民共和國)
     * 中文(中華人民共和國) > Options > Microsoft Pinyin > Options > Character set > select "Traditional Chinese"
+  * Devices > Mouse > Choose how many lines to scroll each time > 調到 8
 * Control Panel > Clock, Language, and Region >
   * Language >
     * 新增並排序為英文、中文、日文
     * Advanced settings >
       * Override for display language > 選 English
   * Region > Administrative > Language for non-Unicode programs > 改成 "Japanese (Japan)"
+  * Clock, Language, and Region > Language > Advanced settings > Change language bar hot keys > 全部取消　(搭配 Mac style shortcut 使用)
 
 # 安裝應用程式
 
