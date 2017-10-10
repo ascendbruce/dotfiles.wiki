@@ -39,6 +39,7 @@
 * uplay
 * Origin
 * AutoHotkey
+* Workrave
 
 # 個別程式設定
 
