@@ -56,3 +56,4 @@
 ## AutoHotkey
 
 * 使用這個 script 可以模擬出 cmd+c, cmd+v 等 mac style 快速鍵 https://gist.github.com/ascendbruce/677c3169259c975259045f905cd889d6
+* 建立一個捷徑放在 `C:\Users\ascen\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
