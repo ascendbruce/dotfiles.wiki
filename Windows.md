@@ -57,3 +57,7 @@
 
 * 使用這個 script 可以模擬出 cmd+c, cmd+v 等 mac style 快速鍵 https://gist.github.com/ascendbruce/677c3169259c975259045f905cd889d6
 * 建立一個捷徑放在 `C:\Users\ascen\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
+
+## 開機後自動登入預設使用者，不用輸入密碼
+
+https://www.newmobilelife.com/2015/08/24/win-10-auto-login/
