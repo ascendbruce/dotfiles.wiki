@@ -41,6 +41,7 @@
 * AutoHotkey
 * Workrave
 * PIME 拼音輸入法 - 中州韻 https://github.com/EasyIME/PIME/releases
+* EAC
 
 # 個別程式設定
 
