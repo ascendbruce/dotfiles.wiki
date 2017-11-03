@@ -1,9 +1,5 @@
 此設定筆記基於 Windows 10 Pro 台灣版。我把 Windows 當作遊戲機使用，因此設定的取向跟工作用電腦是不同的。
 
-# Reclaim Windows 10
-
-把一些侵犯隱私的功能關閉 https://gist.github.com/alirobe/7f3b34ad89a159e6daa1
-
 # Windows 設定
 
 * Settings
@@ -62,3 +58,7 @@
 ## 開機後自動登入預設使用者，不用輸入密碼
 
 https://www.newmobilelife.com/2015/08/24/win-10-auto-login/
+
+# Reclaim Windows 10
+
+把一些侵犯隱私的功能關閉 https://gist.github.com/alirobe/7f3b34ad89a159e6daa1
