@@ -18,6 +18,7 @@
       * Override for display language > 選 English
       * Change language bar hot keys > 全部取消　(搭配 Mac style shortcut 使用)
   * Region > Administrative > Language for non-Unicode programs > 改成 "Japanese (Japan)"
+  * Control Panel > Network and Internet > Network Connections > 右鍵點選主要網路 Properties > 選 Internet Protocol Version 4 (TCP/IPv4) > Properties > 修改 DNS 成 8.8.8.8
 
 # 安裝應用程式
 
