@@ -11,6 +11,7 @@
     * 中文(中華人民共和國) > Options > Microsoft Pinyin > Options > Character set > select "Traditional Chinese"
   * Devices > Mouse > Choose how many lines to scroll each time > 調到 8
   * Personalization > Taskbar > Select which icons appear on the taskbar > 打開 Always show all icons in the notification area
+  * Privacy 一個一個檢查
 * Control Panel > Clock, Language, and Region >
   * Language >
     * 新增並排序為英文、中文、日文
