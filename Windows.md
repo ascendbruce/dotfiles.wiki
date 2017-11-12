@@ -4,7 +4,7 @@
 
 * Settings
   * Update & security > 
-    * Change active hours > 改成 4PM to 4AM
+    * Change active hours > 改成 8AM to 2AM (你會用電腦的時間)
     * Restart Option > 關閉
   * Time & language > Region & language > 
     * Add a language > 中文(簡體) > 中文(中華人民共和國)
@@ -37,6 +37,7 @@
 * uplay
 * Origin
 * AutoHotkey
+* RescueTime
 * Workrave
 * PIME 拼音輸入法 - 中州韻 https://github.com/EasyIME/PIME/releases
 * EAC
