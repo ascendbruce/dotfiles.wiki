@@ -150,7 +150,7 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 * Advanced > Syncing > 設定 sync 資料夾
 * General > Alfred Hotkey 改成 F1
 * Features > Clipboard > 啟用
-* Features > 1Password > 考慮啟用
+* Features > Web Bookmarks > 啟用 Google Chrome Bookmarks
 * Appearance > 選 Yosemite Custom (v3)
 
 ### HyperDock
