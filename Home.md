@@ -150,6 +150,7 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 * Advanced > Syncing > 設定 sync 資料夾
 * General > Alfred Hotkey 改成 F1
 * Features > Clipboard > 啟用
+* Features > Snippets > 勾選 Automatically expand snippets by keyword 並授權
 * Features > Web Bookmarks > 啟用 Google Chrome Bookmarks
 * Appearance > 選 Yosemite Custom (v3)
 
