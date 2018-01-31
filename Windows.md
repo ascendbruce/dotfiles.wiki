@@ -45,6 +45,10 @@
 
 # 個別程式設定
 
+## 檔案總管
+
+* View > 勾選 File name extensions
+
 ## Avast
 
 * 設定 > 勾選 無訊息模式
