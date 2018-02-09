@@ -63,6 +63,17 @@ https://github.com/alexandroid/delete-immediately
 
 http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
 
+### Apple Calendar sync Google Calendar 出錯
+
+> The URL https://apidata.googleusercontent.com/caldav/v2/xxxxxx/user/ encountered HTTP error 404. Make sure the URL is correct.
+
+根據[這篇](https://productforums.google.com/forum/#!topic/calendar/phPuCRXiJXc) 執行：
+
+```
+rm -fr  ~/Library/Calendars/Pending Events/*
+rm -fr ~/Library/Calendars/Incoming/*
+```
+
 ### System Preferences
 
 這份設定大至上以 macOS 10.12 Sierra 為基準，其他版本上的文字、選項不一樣是正常的。
