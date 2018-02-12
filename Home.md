@@ -70,7 +70,7 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 根據[這篇](https://productforums.google.com/forum/#!topic/calendar/phPuCRXiJXc) 執行：
 
 ```
-rm -fr  ~/Library/Calendars/Pending Events/*
+rm -fr  ~/Library/Calendars/Pending\ Events/*
 rm -fr ~/Library/Calendars/Incoming/*
 ```
 
@@ -159,7 +159,7 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 
 * PowerPack > 載入 License
 * Advanced > Syncing > 設定 sync 資料夾
-* General > Alfred Hotkey 改成 F1
+* General > Alfred Hotkey 改成 cmd + space
 * Features > Clipboard > 啟用
 * Features > Snippets > 勾選 Automatically expand snippets by keyword 並授權
 * Features > Web Bookmarks > 啟用 Google Chrome Bookmarks
