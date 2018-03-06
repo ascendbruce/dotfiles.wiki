@@ -66,6 +66,10 @@
 
 https://www.newmobilelife.com/2015/08/24/win-10-auto-login/
 
+# 禁止挖礦網站
+
+https://github.com/Marfjeh/coinhive-block/wiki/Installation-on-windows-Linux-Mac-OSX
+
 # Reclaim Windows 10
 
 把一些侵犯隱私的功能關閉 https://gist.github.com/alirobe/7f3b34ad89a159e6daa1
