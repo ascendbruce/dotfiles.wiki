@@ -55,6 +55,10 @@ http://www.macworld.com/article/1053471/sleepmode.html
 
     defaults write -g ApplePressAndHoldEnabled -bool false
 
+### 禁止挖礦網站
+
+https://github.com/Marfjeh/coinhive-block/wiki/Installation-on-windows-Linux-Mac-OSX
+
 ### 直接刪除檔案
 
 https://github.com/alexandroid/delete-immediately
