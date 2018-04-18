@@ -39,14 +39,17 @@
 
 http://www.macworld.com/article/1053471/sleepmode.html
 
+### 自動清理 Downloads 資料夾
+
+安裝 https://github.com/ascendbruce/downloads-folder-cleaner
+
 ### 改變 screenshot 圖片儲存位置
 
 改到 Dropbox 下是為了可以跨電腦共用，反正有時間戳記所以不會 conflicts。
 
-依照 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/
+依照 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/ 說明
 
-    mkdir -p ~/Dropbox/Photos/Screenshots
-    defaults write com.apple.screencapture location ~/Dropbox/Photos/Screenshots
+    defaults write com.apple.screencapture location ~/Downloads
     killall SystemUIServer
 
 ### 停用 Accent Picker
