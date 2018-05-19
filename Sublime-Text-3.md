@@ -37,7 +37,6 @@ last updated 2018-05-19
     "content_highlight_bar": false,
 
     // disable gutter icon
-    // If you want to disable all gutter icons, please define `user_bracket_styles` and set icon to none
     "user_bracket_styles": {
         "default":      { "icon": "none", "style": "outline" },
         "unmatched":    { "icon": "none" },
