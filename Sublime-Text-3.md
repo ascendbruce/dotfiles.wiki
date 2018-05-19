@@ -5,8 +5,8 @@
 
 # Theme & Color Scheme
 
-* [Seti_UI](https://sublime.wbond.net/packages/Seti_UI) (Theme, 目前最推薦)
-* [Railscasts Extended](https://sublime.wbond.net/packages/Railscasts%20Extended) (Color Scheme, 目前推薦, 黑底暖色為主)
+* [Monokai Pro](https://www.monokai.pro/) 製作精細、完整度高，但要付費，有 trial 版
+* [Seti_UI](https://sublime.wbond.net/packages/Seti_UI) (Theme) + [Railscasts Extended](https://sublime.wbond.net/packages/Railscasts%20Extended) (Color Scheme)
 
 # 比較精華的 Packages
 
@@ -23,7 +23,6 @@
 * Rails Latest Migration
 * Related Files
 * RSpec
-* Seti_UI
 * SideBarEnhancements
 * TrailingSpaces
 
@@ -31,60 +30,26 @@
 
 ## BracketHighlighter
 
+last updated 2018-05-19
+
 ```json
 {
+    "content_highlight_bar": false,
 
-    "brackets": [
-        {
-            "name": "ruby",
-            "open": "((?:(?<=^)|(?<==))\\s*\\b(?:if|begin|case)\\b|^\\s*\\b(?:case|for|until|unless|while|class|module|def\\b[\\p{Ll}\\p{Lu}]*)|\\bdo)\\b",
-            "close": "\\b(end)\\b",
-            "style": "default",
-            "scope_exclude": ["string", "comment"],
-            "plugin_library": "bh_modules.rubykeywords",
-            "language_filter": "whitelist",
-            "language_list": ["Ruby", "RSpec", "Ruby on Rails"],
-            "enabled": true
-        }
-    ],
-
-    "bracket_styles": {
-
-        "default": {
-            "icon": "",
-            "color": "brackethighlighter.default",
-            "style": "outline"
-        },
-
-        "unmatched": {
-            "icon": "question",
-            "style": "outline"
-        },
-        "curly": {
-            "icon": ""
-        },
-        "round": {
-            "icon": ""
-        },
-        "square": {
-            "icon": ""
-        },
-        "angle": {
-            "icon": ""
-        },
-        "tag": {
-            "icon": "",
-            "style": "outline"
-        },
-        "single_quote": {
-            "icon": ""
-        },
-        "double_quote": {
-            "icon": ""
-        },
-        "regex": {
-            "icon": ""
-        }
+    // disable gutter icon
+    // If you want to disable all gutter icons, please define `user_bracket_styles` and set icon to none
+    "user_bracket_styles": {
+        "default":      { "icon": "none", "style": "outline" },
+        "unmatched":    { "icon": "none" },
+        "curly":        { "icon": "none" },
+        "round":        { "icon": "none" },
+        "square":       { "icon": "none" },
+        "angle":        { "icon": "none" },
+        "tag":          { "icon": "none" },
+        "c_define":     { "icon": "none" },
+        "single_quote": { "icon": "none" },
+        "double_quote": { "icon": "none" },
+        "regex":        { "icon": "none" }
     }
 }
 ```
@@ -108,7 +73,9 @@
 
 ## CTags
 
-新版的內建 index 似乎還蠻好用的，應該會放棄 CTags 解法，原本的設定文在 http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
+新版的內建 index 還算好用的，但想要更高度自訂的話可以用 CTags 解法，參考 http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
+
+但 sublime + Ctags 的缺點是 build 要一段時間，其間有些功能不能用
 
 ## ERB `end` tag 衝突問題
 
