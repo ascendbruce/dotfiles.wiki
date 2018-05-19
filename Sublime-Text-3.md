@@ -32,7 +32,7 @@
 
 last updated 2018-05-19
 
-```json
+```js
 {
     "content_highlight_bar": false,
 
