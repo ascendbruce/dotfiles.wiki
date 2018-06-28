@@ -164,6 +164,8 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 
 ### Alfred
 
+有些是出於隱私考量，Alfred 本身不會 sync 的設定。
+
 * PowerPack > 載入 License
 * Advanced > Syncing > 設定 sync 資料夾
 * General > Alfred Hotkey 改成 cmd + space
