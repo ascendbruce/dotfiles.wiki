@@ -121,8 +121,8 @@ rm -fr ~/Library/Calendars/Incoming/*
 * Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
 * Keyboard > Keyboard Shortcuts >
   * Input Source > 
-    * Select the previous input source: cmd+space
-    * Select next source in input menu: option+cmd+space
+    * Select the previous input source: option+space (會跟 trello app 的預設衝突，把 trello 的快速鍵取消)
+    * Select next source in input menu: 取消
   * Spotlight > Show Spotlight search: ctrl+option+space
   * Accessibility > 取消所有快速鍵 (目前用不到，且會跟我的 Alfred 快速鍵衝突)
   * Application Shortcuts >
