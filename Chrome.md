@@ -7,6 +7,9 @@
 名字盡可能用短縮寫才不會佔用 tab bar 的空間
 
 * chrome://settings/ >
+  * Manage search engines >
+    * gt: http://translate.google.com.tw/#auto/zh-TW/%s
+    * yd: http://tw.dictionary.yahoo.com/dictionary?p=%s
   * Advance >
     * Send a "Do Not Track" request with your browsing traffic > on
     * Manage passwords > Offer to save passwords > off
