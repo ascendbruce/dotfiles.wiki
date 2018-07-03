@@ -118,7 +118,12 @@ rm -fr ~/Library/Calendars/Incoming/*
     * 勾選 Announce the time > On the hour
 * Sound > Sound Effects > Play feedback when volume is changed
 * Keyboard > Key Repeat 跟 Delay Until Repeat 都拉到最右邊
-* Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
+* Keyboard > Text >
+  * Correct spelling automatically: 取消
+  * Capitalize words automatically: 取消
+  * Add period with double-space: 取消
+  * Touch bar typing suggestions: 取消 (因為我基本上用外接鍵盤，這功能不太有用，反而會在視線邊邊閃爍)
+  * Spelling > Set up... > 勾選 U.S. English & 取消 British English
 * Keyboard > Keyboard Shortcuts >
   * Input Source > 
     * Select the previous input source: option+space (會跟 trello app 的預設衝突，把 trello 的快速鍵取消)
