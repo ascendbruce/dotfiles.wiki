@@ -191,7 +191,7 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
   * 不要給系統密碼、不要給 Accessibility 權限，如果已經給了，請移除重裝。[原因](http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/)
   * 不要開 Camera upload
   * 不要開 Screenshot upload
-* General > Dropbox badge > 選 Never show
+* General > Dropbox badge > 選 Never show (這個功能似乎是一直討權限的原因)
 
 ### 新自然輸入法
 
