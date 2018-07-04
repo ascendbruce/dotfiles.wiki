@@ -10,6 +10,7 @@
   * Manage search engines >
     * gt: http://translate.google.com.tw/#auto/zh-TW/%s
     * yd: http://tw.dictionary.yahoo.com/dictionary?p=%s
+    * extensions: https://chrome.google.com/webstore/search/%s?hl=en-US
   * Advance >
     * Send a "Do Not Track" request with your browsing traffic > on
     * Manage passwords > Offer to save passwords > off
