@@ -13,6 +13,10 @@
 
 參考 plugin 列表：https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
 
+## zsh-syntax-highlighting
+
+參考 https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md#oh-my-zsh
+
 ## Command line tools
 
 ### subl
