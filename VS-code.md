@@ -5,6 +5,7 @@ Package
 * Go
 * Sublime Text keymap and settings 之後會跳出選項問你要不要 import from sublime text，選 yes
 * GitLens
+* Markdown all in one
 * Monokai Pro
 
 Key binding
