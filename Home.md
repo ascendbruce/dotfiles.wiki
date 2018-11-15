@@ -260,6 +260,15 @@ Path bar, Status bar 通通叫出來
 
 * Notifications 通通關掉
 
+### Hocus Focus
+
+TODO
+
+### Docker + Kitematic
+
+DBMS
+Redis
+
 ### Source Tree
 
 * 見 [[Source Tree]]
