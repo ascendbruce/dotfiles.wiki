@@ -208,9 +208,8 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 
 ### GitHub app
 
-* General > Remember open repository windows when quitting > 取消
-* General > Open repositories in a new window > 勾選
-* Advanced > Install Command Line Tools
+* Dropdown menu > GitHub Desktop > Install Command Line Tools
+* Preference > Advanced > Shell > iTerm2
 
 ### Finder 設定
 
