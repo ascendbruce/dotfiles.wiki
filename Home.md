@@ -262,7 +262,12 @@ Path bar, Status bar 通通叫出來
 
 ### Hocus Focus
 
-TODO
+* General >
+  * Launch on start > 開啟
+  * Shortcut > 取消
+* Profile > 只留下一個 profile 就好
+  * Default timeout interval: 9999999
+* 要自動隱藏的程式選 Hide when the focus is lost
 
 ### Docker + Kitematic
 
