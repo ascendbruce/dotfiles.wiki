@@ -146,6 +146,13 @@ rm -fr ~/Library/Calendars/Incoming/*
   1. `168.95.192.1` (如果是 HiNet 用戶)
   2. `8.8.8.8`
 
+### 優化儲存空間
+
+* Apple logo > About this Mac > Storage > Manage... >
+  * 啟用 Store in iCloud
+  * 啟用 Optimize Storage
+  * 啟用 Empty Trash Automatically
+
 ### MIDI 設定
 
 拿出支援 96kHz 的 DAC 裝置然後：
