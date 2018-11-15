@@ -45,7 +45,7 @@ http://www.macworld.com/article/1053471/sleepmode.html
 
 ### 改變 screenshot 圖片儲存位置
 
-改到 Dropbox 下是為了可以跨電腦共用，反正有時間戳記所以不會 conflicts。
+改到 Downloads 下讓自動清理去清。
 
 依照 https://www.ihash.eu/2014/11/change-screenshot-save-file-location-os-x-10-10-yosemite/ 說明
 
