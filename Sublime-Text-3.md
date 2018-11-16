@@ -392,3 +392,81 @@ config
 }
 
 ```
+
+### 2018-11-16
+
+key binding
+
+```
+[
+  {"keys": ["super+shift+r"], "command": "reveal_in_side_bar"},
+  {"keys": ["super+k", "super+m"], "command": "chain", "args": { "commands": [ ["toggle_side_bar"], ["toggle_minimap"] ] } },
+  {"keys": ["super+b", "super+k"], "command": "toggle_minimap" },
+  {"keys": ["option+p"], "command": "side_bar_copy_path_absolute_from_project"},
+  {"keys": ["ctrl+shift+r"], "command": "reindent" , "args": {"single_line": false}},
+  {"keys": ["super+option+down"], "command": "navigate_to_definition" },
+  {"keys": ["super+option+b"], "command": "git_blame" },
+  {"keys": ["super+option+c"], "command": "git_raw", "args": { "command": "git checkout", "append_current_file": true } },
+  { "keys": ["super+ctrl+alt+down"], "command": "goto_definition" },
+  { "keys": ["super+alt+down"], "command": "navigate_to_definition" },
+  { "keys": ["super+alt+up"], "command": "jump_back" },
+  { "keys": ["super+option+up"], "command": "jump_prev" },
+]
+```
+
+config
+
+```
+{
+	"color_scheme": "Packages/Theme - Monokai Pro/Monokai Pro.tmTheme",
+	"detect_slow_plugins": false,
+	"ensure_newline_at_eof_on_save": true,
+	"fade_fold_buttons": false,
+	"file_exclude_patterns":
+	[
+		"_site/*",
+		"tmp/",
+		"*.csv",
+		".DS_Store",
+		".tags",
+		".tags_sorted_by_file",
+		".gemtags",
+		"coverage/",
+		"reek.html",
+		"*.dump",
+		"log/*.log",
+		"rails_best_practices_output.html"
+	],
+	"folder_exclude_patterns":
+	[
+		".git"
+	],
+	"font_face": "Source Code Pro",
+	"font_size": 13.0,
+	"highlight_line": true,
+	"hot_exit": false,
+	"ignored_packages":
+	[
+		"Markdown Extended",
+		"MarkdownEditing",
+		"SmartMarkdown",
+		"Vintage"
+	],
+	"line_padding_bottom": 1,
+	"line_padding_top": 1,
+	"match_brackets": false,
+	"rulers":
+	[
+		72,
+		100,
+		100.2
+	],
+	"scroll_past_end": true,
+	"show_full_path": true,
+	"tab_size": 2,
+	"theme": "Monokai Pro.sublime-theme",
+	"translate_tabs_to_spaces": true,
+	"trim_trailing_white_space_on_save": false,
+	"wide_caret": true
+}
+```
