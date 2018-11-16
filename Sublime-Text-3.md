@@ -15,6 +15,7 @@
 * BracketHighlighter
 * Chain of Command (下面的 Key Bindings 設定會用到)
 * Color Highlighter
+* CursorRuler
 * Emmet (Zen Code)
 * ERB_Snippets (if, ife, else, end, lt 等 snippets)
 * Git (用 Command Palette 下 git 指令)
