@@ -185,6 +185,7 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 * Features > Snippets > 勾選 Automatically expand snippets by keyword 並授權
 * Features > Web Bookmarks > 啟用 Google Chrome Bookmarks
 * Appearance > 選 Yosemite Custom (v3)
+* 設定 Alfred Remote
 
 ### HyperDock
 
