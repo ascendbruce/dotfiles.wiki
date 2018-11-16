@@ -12,6 +12,7 @@
 
 * Alignment (cmd+shift+a 多行對齊)
 * ApplySyntax (偵測正確的語法，例如 rb => ruby, ror, rspec...)
+* BracketHighlighter
 * Chain of Command (下面的 Key Bindings 設定會用到)
 * Color Highlighter
 * Emmet (Zen Code)
