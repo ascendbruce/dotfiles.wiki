@@ -188,9 +188,11 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 * Appearance > 選 Yosemite Custom (v3)
 * 設定 Alfred Remote
 
-### DashDoc
+### Dash Doc
 
-* General > Set Up Syncing... > 選 Dash.dashsync 所在的資料夾
+* General >
+  * Set Up Syncing... > 選 Dash.dashsync 所在的資料夾
+  * Dismiss main window when I active a different app (同時也把 Dash 指定成 Assign to All Desktop)
 
 ### HyperDock
 
