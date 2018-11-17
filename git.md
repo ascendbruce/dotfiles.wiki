@@ -6,8 +6,11 @@ brew install git
 
 ## GitHub Desktop
 
-* Dropdown menu > GitHub Desktop > Install Command Line Tools
 * Preference > Advanced > Shell > iTerm2
+* Dropdown menu > GitHub Desktop > Install Command Line Tools。或者：
+    ```
+    ls -s /Applications/GitHub\ Desktop.app/Contents/MacOS/github_cli /usr/local/bin/github
+    ```
 
 ## 啟用 diff-highlight
 
