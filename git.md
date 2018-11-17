@@ -23,6 +23,15 @@ https://matthewsetter.com/better-git-diff-support/
 ln -s /usr/local/Cellar/git/2.19.1/share/git-core/contrib/diff-highlight/diff-highlight /usr/local/bin/diff-highlight
 ```
 
+跟
+
+```
+# ~/.gitconfig
+
+[core]
+    pager = /usr/local/bin/diff-highlight | less
+```
+
 ## 其餘設定
 
 https://github.com/ascendbruce/dotfiles/blob/master/setup-git.sh
