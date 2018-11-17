@@ -25,16 +25,6 @@
 
     ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
 
-### github
-
-先裝 app 再從偏好設定 > Advanced 裡裝 command line tool
-
-or:
-
-```
-ls -s /Applications/GitHub\ Desktop.app/Contents/MacOS/github_cli /usr/local/bin/github
-```
-
 ### stree
 
 先裝 app 再從選單裝 command line tool
