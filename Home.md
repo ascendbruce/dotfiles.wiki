@@ -8,7 +8,7 @@
 
 1. 用 GetMacApps 安裝常見軟體
 2. 單獨安裝並開啟 1Password
-3. 安裝設定 git
+3. 安裝設定 [[git]]
 4. 抓下本 dotfiles 專案並安裝設定 zsh
 5. 依照 GoRails 的教學設定安裝 Rails, [default install bundler](https://philna.sh/blog/2017/03/22/always-install-bundler-alongside-ruby-with-rbenv/)
 6. 安裝其他要用的軟體
@@ -213,11 +213,6 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
   * Candidate Selection > 改成 asdfzxcvb
 * Advanced >
   * Display Input Code > 改 Pinyin
-
-### GitHub app
-
-* Dropdown menu > GitHub Desktop > Install Command Line Tools
-* Preference > Advanced > Shell > iTerm2
 
 ### Finder 設定
 
