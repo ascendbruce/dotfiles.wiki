@@ -27,7 +27,7 @@ ln -s /usr/local/Cellar/git/2.19.1/share/git-core/contrib/diff-highlight/diff-hi
 
 https://github.com/ascendbruce/dotfiles/blob/master/setup-git.sh
 
-## 不同 host
+## 不同 key
 
 ```
 # ~/.ssh/config
