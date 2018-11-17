@@ -26,3 +26,22 @@ ln -s /usr/local/Cellar/git/2.19.1/share/git-core/contrib/diff-highlight/diff-hi
 ## 其餘設定
 
 https://github.com/ascendbruce/dotfiles/blob/master/setup-git.sh
+
+## 不同 host
+
+```
+# ~/.ssh/config
+
+Host github.com
+  User git
+  Hostname github.com
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_rsa
+
+Host github-work
+  User git
+  Hostname github.com
+  PreferredAuthentications publickey
+  IdentitiesOnly yes
+  IdentityFile ~/.ssh/id_rsa_at_work
+```
