@@ -145,6 +145,7 @@ rm -fr ~/Library/Calendars/Incoming/*
 * Network
   1. `168.95.192.1` (如果是 HiNet 用戶)
   2. `8.8.8.8`
+* Sharing > 設定 Computer Name
 
 ### 優化儲存空間
 
