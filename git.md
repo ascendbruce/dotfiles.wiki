@@ -1,5 +1,7 @@
 ## 使用 homebrew 版本
 
+這樣用 contrib 比較方便
+
 ```
 brew install git
 ```
