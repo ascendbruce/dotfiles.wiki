@@ -12,6 +12,7 @@
 4. 抓下本 dotfiles 專案並安裝設定 zsh
 5. 依照 GoRails 的教學設定安裝 Rails, [default install bundler](https://philna.sh/blog/2017/03/22/always-install-bundler-alongside-ruby-with-rbenv/)
 6. 安裝其他要用的軟體
+  * RescueTime
 
 # Mac 設定
 
