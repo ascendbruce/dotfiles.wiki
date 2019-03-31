@@ -91,7 +91,9 @@ rm -fr ~/Library/Calendars/Incoming/*
   * Minimize windows using > 選 Scale effect
   * Double-click a windows' title bar to > 選 minimize
 * Accessibility > 
-  * Mouse & Trackpad > Trackpad Options... > Enable dragging > three fingers drag
+  * Mouse & Trackpad > Trackpad Options... >
+    * Scroll speed > 拉到最快
+    * Enable dragging > three fingers drag
   * Zoom >
     * 游標大小: 調整到與 System Preferences 右上角的 search box 同高
     * 勾選 Use keyboard shortcuts to zoom
