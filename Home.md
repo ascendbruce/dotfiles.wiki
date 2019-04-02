@@ -191,6 +191,8 @@ Audio MIDI Setup > Built-in Output > 改成 2 ch 24-bit integer 96.0 kHz
 * Appearance > 選 Yosemite Custom (v3)
 * 設定 Alfred Remote
 
+如果是 TimeMachine restore，得把 remote 資料夾砍掉重設 [[Solved] Can't connect two macs to Alfred Remote](https://www.alfredforum.com/topic/12126-solved-cant-connect-two-macs-to-alfred-remote/)
+
 ### Dash Doc
 
 * General >
