@@ -243,3 +243,23 @@ config
 	"wide_caret": true
 }
 ```
+
+## 2019-05-18
+
+```
+// SublimeLinter Settings - User
+{
+  "lint_mode": "load_save",
+  "styles": [
+    {
+      "mark_style": "squiggly_underline"
+    }
+  ],
+  "paths": {
+    "linux": [],
+    "osx": ["~/.rbenv/shims"],
+    "windows": []
+  }
+}
+
+```
