@@ -80,6 +80,8 @@ http://www.macworld.com/article/1053471/sleepmode.html
 
 https://github.com/alexandroid/delete-immediately
 
+現在已內建，組合鍵是 `cmd+option+delete`
+
 ### 解除 iTunes play button 綁架
 
 http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
