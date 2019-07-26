@@ -12,6 +12,13 @@
     * yd: http://tw.dictionary.yahoo.com/dictionary?p=%s
     * extensions: https://chrome.google.com/webstore/search/%s?hl=en-US
   * Advance >
-    * Send a "Do Not Track" request with your browsing traffic > on
     * Manage passwords > Offer to save passwords > off
     * Offer to translate pages > off
+
+
+沒有自動同步的 Extensions
+
+可能要手動處理
+
+* Quick Javascript Switcher
+* Page Monitor
