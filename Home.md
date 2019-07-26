@@ -10,7 +10,8 @@
 2. 單獨安裝並開啟 1Password
 3. 安裝設定 [[git]]
 4. 抓下本 dotfiles 專案並安裝設定 zsh
-5. 依照 GoRails 的教學設定安裝 Rails, [default install bundler](https://philna.sh/blog/2017/03/22/always-install-bundler-alongside-ruby-with-rbenv/)
+5. 依照 GoRails 的教學設定安裝 Rails, [default install bundler](https://philna.sh/blog/2017/03/22/always-install-bundler-alongside-ruby-with-rbenv/)。
+  * 其中注意一下 readline 的 config，可參考 [MACOSX 下 RUBY 無法在 IRB 中輸入中文的方法](https://medium.com/@esther.tsai/macosx-%E4%B8%8B-ruby-%E7%84%A1%E6%B3%95%E5%9C%A8-irb-%E4%B8%AD%E8%BC%B8%E5%85%A5%E4%B8%AD%E6%96%87%E7%9A%84%E6%96%B9%E6%B3%95-4012c04f1edb)
 6. 安裝其他要用的軟體
   * RescueTime
 
@@ -22,7 +23,7 @@
 
 [Get Mac Apps](http://getmacapps.com/) 可快速勾選安裝一些常用的工具
 
-其中 1Password 要盡早設定完成，才能方便登入各種服務。
+其中 1Password 要盡早設定完成，才能方便登入各種服務，但因為牽涉到密碼，建議自己去官網下載。
 
 安裝 Dropbox 時 **不要** 給系統密碼。原因: http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/
 
@@ -35,10 +36,6 @@
 到 `System Preferences... > Security & Privacy` 允許該程式、或暫時允許任何程式安裝
 
 ## 系統設定調整
-
-### 改回 Old style sleep mode 以加快 wakeup 速度
-
-http://www.macworld.com/article/1053471/sleepmode.html
 
 ### 自動清理 Downloads 資料夾
 
@@ -63,14 +60,6 @@ http://www.macworld.com/article/1053471/sleepmode.html
 
 https://github.com/Marfjeh/coinhive-block/wiki/Installation-on-windows-Linux-Mac-OSX
 
-### 直接刪除檔案
-
-https://github.com/alexandroid/delete-immediately
-
-### 解除 iTunes play button 綁架
-
-http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
-
 ### Apple Calendar sync Google Calendar 出錯
 
 > The URL https://apidata.googleusercontent.com/caldav/v2/xxxxxx/user/ encountered HTTP error 404. Make sure the URL is correct.
@@ -81,6 +70,19 @@ http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-bin
 rm -fr  ~/Library/Calendars/Pending\ Events/*
 rm -fr ~/Library/Calendars/Incoming/*
 ```
+## 這幾個是我後來基本上也不採用了，留在這裡當備忘而已
+
+### 改回 Old style sleep mode 以加快 wakeup 速度
+
+http://www.macworld.com/article/1053471/sleepmode.html
+
+### 直接刪除檔案
+
+https://github.com/alexandroid/delete-immediately
+
+### 解除 iTunes play button 綁架
+
+http://ascendbruce.logdown.com/posts/141169-get-rid-of-itunes-and-media-keys-binding
 
 ### System Preferences
 
