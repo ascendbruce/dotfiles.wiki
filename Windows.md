@@ -18,6 +18,7 @@
     * Advanced settings >
       * Override for display language > 選 English
       * Change language bar hot keys > 全部取消　(搭配 Mac style shortcut 使用)
+    * Spelling, typing, & keyboard settings  > Typing > Advanced Keyboard settings > Input language hot keys > Change Key Sequence... > 取消 Left Alt + Shift (因為會跟我慣用的 AHK 的 Alt+Shift+方向鍵 衝突)
   * Region > Administrative > Language for non-Unicode programs > 改成 "Japanese (Japan)"
   * Network and Internet > Network Connections > 右鍵點選主要網路 Properties > 選 Internet Protocol Version 4 (TCP/IPv4) > Properties > 修改 DNS 成 8.8.8.8
 
