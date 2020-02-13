@@ -26,7 +26,6 @@
 
 使用 https://ninite.com 安裝常見程式
 
-* Avast
 * Steam
 * VLC
 * iTunes
@@ -46,13 +45,13 @@
 
 # 個別程式設定
 
+## 防毒軟體
+
+目前（2020-02-13）建議使用內建的或 malwarebytes
+
 ## 檔案總管
 
 * View > 勾選 File name extensions
-
-## Avast
-
-* 設定 > 勾選 無訊息模式
 
 ## Steam
 
