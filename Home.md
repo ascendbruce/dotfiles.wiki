@@ -27,6 +27,8 @@
 
 安裝 Dropbox 時 **不要** 給系統密碼。原因: http://applehelpwriter.com/2016/07/28/revealing-dropboxs-dirty-little-security-hack/
 
+Monterey 目前有個問題是左右切換 spaces 時動畫特別慢，目前已知的 workaround 是停用 ProMotion (120Hz)
+
 我不定期會更新 [[Apps 備忘]] 列表，可以參考。
 
 ### 若遇到無法安裝的 App
