@@ -20,8 +20,9 @@
 
 ### Profiles > Colors
 
-* Load Presets... > import > 匯入 [Tomorrow Night Bright.itermcolors](https://github.com/chriskempson/tomorrow-theme/blob/master/iTerm2/Tomorrow%20Night%20Bright.itermcolors) (事先下載到 Dropbox 存起來以後可以重複用)
-* Load Presets... > 選擇 Tomorrow Night Bright
+* Use separate colors for light and dark mode > 取消 (因為我要它總是 dark mode)
+* Load Presets... > import > 匯入 Monokai_Pro_mod (這是我從 Monokai_Pro 抓出來魔改的結果，因為我的 IDE 使用 Monokai Pro)
+* Load Presets... > 選擇 Monokai_Pro_mod
 
 ### Profiles > Text
 
