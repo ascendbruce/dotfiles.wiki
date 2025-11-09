@@ -72,6 +72,18 @@ https://github.com/Marfjeh/coinhive-block/wiki/Installation-on-windows-Linux-Mac
 rm -fr  ~/Library/Calendars/Pending\ Events/*
 rm -fr ~/Library/Calendars/Incoming/*
 ```
+
+## Window Manager
+
+- Rectangle
+
+<img width="962" height="886" alt="Rectangle shortcuts" src="https://github.com/user-attachments/assets/c496f5a8-858e-4eb8-a168-6fa4fbd33446" />
+
+- Swift Shift
+
+<img width="322" height="527" alt="swift-shfit" src="https://github.com/user-attachments/assets/def3af64-6171-4923-95b8-462cbecbfa75" />
+
+
 ## 這幾個是我後來基本上也不採用了，留在這裡當備忘而已
 
 ### 改回 Old style sleep mode 以加快 wakeup 速度
