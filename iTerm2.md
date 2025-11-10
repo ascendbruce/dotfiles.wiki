@@ -46,6 +46,10 @@
 * 刪除 `option` + `→`
 * Load preset... > xterm with Numeric Keypad (支援 100% 鍵盤的右邊數字鍵)
 
+### Profiles > Advanced
+
+* Semantic History > Open with editor... > VS Code (這個是選擇 cmd+click 檔案路徑的時候，要用哪一個 IDE 打開)
+
 ## Keys
 
 * 新增 `cmd` + `shift` + (`↑` / `↓` / `←` / `→`) : Select Split Pane on (Above / Below / Left / Right)
